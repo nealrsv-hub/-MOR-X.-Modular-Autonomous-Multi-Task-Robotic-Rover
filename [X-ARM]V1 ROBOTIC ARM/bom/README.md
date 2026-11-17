@@ -1,4 +1,6 @@
-# Preliminary bill of materials
+> **Updated estimate, 17 Nov 2026:** the detailed local Rev A BOM totals **₹7,877**, which is **₹2,877 above** the ₹5,000 project ceiling. The ₹4,756 table below is an earlier unverified concept estimate, not the current procurement plan. No components are confirmed purchased. The safe high-current 2S-compatible power supply quote is a major cost driver. Do not reduce electrical protection to meet a cost target.
+
+# Preliminary bill of materials — superseded estimate
 
 The table below is an **unverified planning estimate** from the X-ARM V1 design brief. It does not establish purchases, current prices, exact part ratings or compatibility.
 
