@@ -1,0 +1,19 @@
+interface,local datum,feature,nominal_mm,status
+Rover to base,base XY origin at yaw axis,4 M4 clearance holes at X +/-30 Y +/-30,diameter 4.4,provisional rover pattern
+Base to yaw cradle,base XY origin at yaw axis,4 M3 clearance holes at X +/-24 Y +/-15,diameter 3.4,matched generated parts
+Turntable to shoulder feet,base XY origin at yaw axis,4 M3 clearance holes at X +/-16 Y +/-18,diameter 3.4,matched generated parts
+Shoulder axis,base mounting plane,axis center Z,85,nominal
+Upper rail pair,shoulder center and upper link X axis,end pivot centers X0 and X95 Z0,diameter 5.3,clearance pins requires measured retention
+Upper spacers,shoulder center and upper link X axis,M3 holes X9 and X69 Z+/-5,diameter 3.4,matched rail and spacer holes
+Upper to elbow mounts,elbow center at upper X95,M3 holes X-20 and X-10 Z12,diameter 3.4,matched rail and mount holes
+Elbow axis,upper link datum,center spacing,95,nominal
+Forearm rail pair,elbow center and forearm X axis,end pivot centers X0 and X80 Z0,diameter 5.3,clearance pins requires measured retention
+Forearm spacers,elbow center and forearm X axis,M3 holes X9 and X54 Z+/-5,diameter 3.4,matched rail and spacer holes
+Forearm to wrist mounts,wrist center at forearm X80,M3 slots X-20 and X9 Z9,3 straight length plus 3.4 end diameter,matched generated parts
+Wrist axis,forearm datum,center spacing,80,nominal
+Wrist yoke to palm,wrist center and tool X axis,2 M3 holes X22 Y+/-6,diameter 3.4,captive screws and spacers require length audit
+Gripper jaw guide,palm local X-Y,two long guide slots at X29 and X34,3.4 wide 44 long,sliding screw clearance to qualify
+Jaw opening,opposed inner silicone contact faces,nominal open gap,25,ideal geometry only
+Gripper support,palm top Z0,support shelf bottom and finger maximum height,12 and 10,2mm nominal vertical gap
+625 bearing seats,joint local X-Z,opposed bearing nominal seat diameter,16.3,fit coupon and actual bearing required
+Servo ears shafts and horns,each purchased servo,all purchased mounting and spline interfaces,UNVERIFIED,measure purchased units before release

@@ -1,0 +1,18 @@
+{
+  "method": "FreeCAD exact solid volumes, final bracket-interface reinforcement present in both; baseline solid 5x20 rails, selected windowed 4x18 rails",
+  "links": [
+    {
+      "link": "upper",
+      "baseline_pair_g": 35.38830549003149,
+      "selected_pair_g": 23.18870070637977,
+      "mass_reduction_pct": 34.47354885949038
+    },
+    {
+      "link": "forearm",
+      "baseline_pair_g": 25.632368393777007,
+      "selected_pair_g": 15.600976200560883,
+      "mass_reduction_pct": 39.135643024120746
+    }
+  ],
+  "limitations": "Only rail pair geometry reduction. Other arm parts, servos and fasteners unchanged; no total-arm percentage claimed."
+}

@@ -1,0 +1,32 @@
+part,quantity,solid_density_mass_g,STL,note
+BasePlate,1,57.905,stl/BasePlate.stl,4x M4 clearance on provisional 60mm square; verify MOR-X
+YawServoCradle,1,67.808,stl/YawServoCradle.stl,
+YawBearingLower,1,12.508,stl/YawBearingLower.stl,Printed thrust ring; PTFE washer between faces; not ball bearing
+YawTurntable,1,25.519,stl/YawTurntable.stl,
+YawStopM1,1,0.549,stl/YawStopM1.stl,Yaw lug hits near 82deg; software limit 80deg; mount using final measured housing screw positions
+YawStop1,1,0.549,stl/YawStop1.stl,Yaw lug hits near 82deg; software limit 80deg; mount using final measured housing screw positions
+ShoulderCheekL,1,7.32,stl/ShoulderCheekL.stl,
+ShoulderCheekR,1,10.197,stl/ShoulderCheekR.stl,
+UpperRailL,1,11.594,stl/UpperRailL.stl,
+UpperRailR,1,11.594,stl/UpperRailR.stl,
+UpperSpacer9,1,2.509,stl/UpperSpacer9.stl,
+UpperSpacer69,1,2.509,stl/UpperSpacer69.stl,
+ElbowMountL,1,4.07,stl/ElbowMountL.stl,
+ElbowMountR,1,7.788,stl/ElbowMountR.stl,
+ForearmRailL,1,7.8,stl/ForearmRailL.stl,
+ForearmRailR,1,7.8,stl/ForearmRailR.stl,
+ForeSpacer9,1,1.338,stl/ForeSpacer9.stl,
+ForeSpacer54,1,1.338,stl/ForeSpacer54.stl,
+WristMountL,1,1.83,stl/WristMountL.stl,
+WristMountR,1,2.971,stl/WristMountR.stl,
+WristOutputYoke,1,6.982,stl/WristOutputYoke.stl,Integrated gripper servo cradle; palm attaches below with two captive M3 screws
+QuickChangeGripperPalm,1,3.265,stl/QuickChangeGripperPalm.stl,Two M3 captive attachment screws; paired guide slots; test sliding clearance
+TendonSpool,1,2.016,stl/TendonSpool.stl,10.25mm nominal pitch radius; 70deg gives 12.52mm takeup each jaw; supplied horn interface MEASURE
+JawCarriageL,1,0.875,stl/JawCarriageL.stl,Integrated finger and sliding carriage; silicone contact pad projects inward 1.5mm; spring compliance must be bench verified
+JawRetainerL,1,0.224,stl/JawRetainerL.stl,Captive M3 screws with spacers retain carriage; do not clamp sliding face
+JawCarriageR,1,0.875,stl/JawCarriageR.stl,Integrated finger and sliding carriage; silicone contact pad projects inward 1.5mm; spring compliance must be bench verified
+JawRetainerR,1,0.224,stl/JawRetainerR.stl,Captive M3 screws with spacers retain carriage; do not clamp sliding face
+CounterbalanceAnchor,1,3.113,stl/CounterbalanceAnchor.stl,"Optional experimental spring; +30mm anchor above shoulder, 25mm moving radius; zero payload credit"
+CounterbalanceMovingTab,1,0.563,stl/CounterbalanceMovingTab.stl,
+CableClip0,1,0.284,stl/CableClip0.stl,"External service loop, 20mm minimum provisional bend radius; restrain away from pitch joints"
+CableClip1,1,0.284,stl/CableClip1.stl,"External service loop, 20mm minimum provisional bend radius; restrain away from pitch joints"

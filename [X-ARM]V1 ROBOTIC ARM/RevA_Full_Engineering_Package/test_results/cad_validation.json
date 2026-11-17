@@ -1,0 +1,946 @@
+{
+  "generator": "FreeCAD 1.1.4",
+  "pose_deg": [
+    0,
+    75,
+    -85,
+    10,
+    0
+  ],
+  "parts": [
+    {
+      "name": "BasePlate",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 45594.30977575501,
+      "mass_g_PETG_if_printed": 57.90477341520887,
+      "bbox_mm": [
+        96.0,
+        96.0,
+        5.0
+      ],
+      "local_COM_mm": [
+        -8.926527916424539e-16,
+        6.133871138101778e-16,
+        2.4999999999999982
+      ],
+      "note": "4x M4 clearance on provisional 60mm square; verify MOR-X"
+    },
+    {
+      "name": "YawServoCradle",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 53392.37712375357,
+      "mass_g_PETG_if_printed": 67.80831894716704,
+      "bbox_mm": [
+        54.0,
+        40.0,
+        43.0
+      ],
+      "local_COM_mm": [
+        3.4068335248115634e-17,
+        2.044100114886938e-16,
+        26.500000000000004
+      ],
+      "note": ""
+    },
+    {
+      "name": "YawServo",
+      "kind": "purchased_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 34396.791,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        40.7,
+        19.7,
+        42.9
+      ],
+      "local_COM_mm": [
+        -3.2083794126844626e-16,
+        -1.380247923364423e-16,
+        26.449999999999996
+      ],
+      "note": "Body envelope; yaw shaft location requires measurement"
+    },
+    {
+      "name": "YawBearingLower",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 9848.892969004,
+      "mass_g_PETG_if_printed": 12.508094070635082,
+      "bbox_mm": [
+        68.0,
+        68.0,
+        5.0
+      ],
+      "local_COM_mm": [
+        -6.279450890084498e-15,
+        -2.009237399325525e-15,
+        50.50000000000001
+      ],
+      "note": "Printed thrust ring; PTFE washer between faces; not ball bearing"
+    },
+    {
+      "name": "ThrustWasher",
+      "kind": "purchased_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 984.8892969004002,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        68.0,
+        68.0,
+        0.5
+      ],
+      "local_COM_mm": [
+        -3.924656806302811e-15,
+        -3.2308722783516613e-15,
+        53.250000000000014
+      ],
+      "note": ""
+    },
+    {
+      "name": "YawTurntable",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 20093.60997185611,
+      "mass_g_PETG_if_printed": 25.51888466425726,
+      "bbox_mm": [
+        79.0,
+        72.0,
+        5.0
+      ],
+      "local_COM_mm": [
+        0.3320458598203646,
+        -1.1145984749643043e-15,
+        56.0
+      ],
+      "note": ""
+    },
+    {
+      "name": "YawStopM1",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 432.0,
+      "mass_g_PETG_if_printed": 0.54864,
+      "bbox_mm": [
+        6.0,
+        6.0,
+        12.0
+      ],
+      "local_COM_mm": [
+        3.373073425510458e-17,
+        -44.0,
+        54.0
+      ],
+      "note": "Yaw lug hits near 82deg; software limit 80deg; mount using final measured housing screw positions"
+    },
+    {
+      "name": "YawStop1",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 432.0,
+      "mass_g_PETG_if_printed": 0.54864,
+      "bbox_mm": [
+        6.0,
+        6.0,
+        12.0
+      ],
+      "local_COM_mm": [
+        3.373073425510458e-17,
+        44.0,
+        54.0
+      ],
+      "note": "Yaw lug hits near 82deg; software limit 80deg; mount using final measured housing screw positions"
+    },
+    {
+      "name": "ShoulderCheekL",
+      "kind": "printed",
+      "valid": true,
+      "solids": 2,
+      "volume_mm3": 5763.627730145408,
+      "mass_g_PETG_if_printed": 7.319807217284669,
+      "bbox_mm": [
+        56.0,
+        12.0,
+        44.5
+      ],
+      "local_COM_mm": [
+        -3.962826822036637,
+        -22.1369588173933,
+        74.6464684529643
+      ],
+      "note": ""
+    },
+    {
+      "name": "ShoulderCheekR",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 8028.921602983337,
+      "mass_g_PETG_if_printed": 10.196730435788838,
+      "bbox_mm": [
+        56.0,
+        12.0,
+        44.5
+      ],
+      "local_COM_mm": [
+        -4.872580283649324,
+        23.23148789319857,
+        77.1412464291245
+      ],
+      "note": ""
+    },
+    {
+      "name": "ShoulderServo",
+      "kind": "purchased_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 34396.79099999999,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        40.7,
+        42.9,
+        19.700000000000003
+      ],
+      "local_COM_mm": [
+        -10.349999999999996,
+        -46.45000000000002,
+        2.1153012832457036e-16
+      ],
+      "note": "MG996R body 40.7x19.7x42.9 manufacturer; shaft offset/ears MEASURE before printing"
+    },
+    {
+      "name": "ShoulderHorn",
+      "kind": "purchased_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 473.3955161832895,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        16.0048080267966,
+        2.0,
+        24.490089401035178
+      ],
+      "local_COM_mm": [
+        1.6309620712858761,
+        -19.999999999999996,
+        -0.03679250832047092
+      ],
+      "note": "Use supplied servo horn; hole geometry MEASURE; do not print splines"
+    },
+    {
+      "name": "ShoulderBearing",
+      "kind": "purchased_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 907.1348787240526,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        16.0,
+        5.0,
+        16.0
+      ],
+      "local_COM_mm": [
+        -4.013053396144172e-16,
+        24.5,
+        -4.308052901876509e-16
+      ],
+      "note": "625 bearing 5x16x5 nominal; fit coupon required"
+    },
+    {
+      "name": "ShoulderIdlerPin",
+      "kind": "purchased_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 235.61944901923448,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        5.000000000000001,
+        12.0,
+        5.0
+      ],
+      "local_COM_mm": [
+        -3.9910911794022935e-17,
+        21.0,
+        -1.5078185156567785e-16
+      ],
+      "note": "5mm steel pin, retain axially; measured washers/retainers required"
+    },
+    {
+      "name": "UpperRailL",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 9129.409726921169,
+      "mass_g_PETG_if_printed": 11.594350353189885,
+      "bbox_mm": [
+        52.14845104659476,
+        4.0,
+        116.49516813457069
+      ],
+      "local_COM_mm": [
+        61.26294633474271,
+        -16.999999999999993,
+        -0.09547205042640776
+      ],
+      "note": ""
+    },
+    {
+      "name": "UpperRailR",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 9129.409726921169,
+      "mass_g_PETG_if_printed": 11.594350353189885,
+      "bbox_mm": [
+        52.14845104659476,
+        4.0,
+        116.49516813457069
+      ],
+      "local_COM_mm": [
+        61.26294633474271,
+        16.999999999999993,
+        -0.09547205042640776
+      ],
+      "note": ""
+    },
+    {
+      "name": "UpperSpacer9",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1975.2478338675303,
+      "mass_g_PETG_if_printed": 2.5085647490117635,
+      "bbox_mm": [
+        15.07587583866208,
+        30.0,
+        9.419021589169702
+      ],
+      "local_COM_mm": [
+        8.999999999999998,
+        4.975423359781283e-16,
+        8.633360009742488e-16
+      ],
+      "note": ""
+    },
+    {
+      "name": "UpperSpacer69",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1975.2478338675307,
+      "mass_g_PETG_if_printed": 2.5085647490117644,
+      "bbox_mm": [
+        15.075875838662082,
+        30.0,
+        9.419021589169716
+      ],
+      "local_COM_mm": [
+        69.0,
+        5.101888594298995e-16,
+        5.180016005845493e-16
+      ],
+      "note": ""
+    },
+    {
+      "name": "ElbowServo",
+      "kind": "purchased_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 34396.791000000005,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        29.562673913567224,
+        42.9,
+        44.41191631848477
+      ],
+      "local_COM_mm": [
+        -10.349999999999996,
+        -45.45000000000001,
+        2.1153012832457036e-16
+      ],
+      "note": "MG996R body 40.7x19.7x42.9 manufacturer; shaft offset/ears MEASURE before printing"
+    },
+    {
+      "name": "ElbowHorn",
+      "kind": "purchased_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 473.3955161832893,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        24.45151675886305,
+        2.0,
+        16.0
+      ],
+      "local_COM_mm": [
+        1.6309620712858761,
+        -13.0,
+        -0.03679250832047092
+      ],
+      "note": "Use supplied servo horn; hole geometry MEASURE; do not print splines"
+    },
+    {
+      "name": "ElbowMountL",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3204.5980157489003,
+      "mass_g_PETG_if_printed": 4.069839480001104,
+      "bbox_mm": [
+        45.14467392188881,
+        4.0,
+        61.408129889179435
+      ],
+      "local_COM_mm": [
+        -8.263483111575557,
+        -21.999999999999996,
+        -0.4724536384638509
+      ],
+      "note": ""
+    },
+    {
+      "name": "ElbowMountR",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 6132.676625716733,
+      "mass_g_PETG_if_printed": 7.7884993146602515,
+      "bbox_mm": [
+        45.14467392188881,
+        4.0,
+        61.408129889179435
+      ],
+      "local_COM_mm": [
+        -10.727859902452632,
+        21.0,
+        -0.14212447826728405
+      ],
+      "note": ""
+    },
+    {
+      "name": "ElbowBearing",
+      "kind": "purchased_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 907.1348787240527,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        16.0,
+        5.0,
+        16.0
+      ],
+      "local_COM_mm": [
+        -4.013053396144172e-16,
+        21.499999999999996,
+        -4.308052901876509e-16
+      ],
+      "note": "625 bearing 5x16x5 nominal; fit coupon required"
+    },
+    {
+      "name": "ElbowIdlerPin",
+      "kind": "purchased_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 314.1592653589793,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        5.0,
+        16.0,
+        5.0
+      ],
+      "local_COM_mm": [
+        -2.862364437700054e-17,
+        16.0,
+        1.3570366640911006e-16
+      ],
+      "note": "5mm steel pin, retain axially"
+    },
+    {
+      "name": "ForearmRailL",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 6142.116614394049,
+      "mass_g_PETG_if_printed": 7.800488100280443,
+      "bbox_mm": [
+        101.6860914091263,
+        4.0,
+        36.793325381504104
+      ],
+      "local_COM_mm": [
+        47.05192140458899,
+        -9.999999999999998,
+        -0.2461450182274459
+      ],
+      "note": ""
+    },
+    {
+      "name": "ForearmRailR",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 6142.116614394051,
+      "mass_g_PETG_if_printed": 7.800488100280445,
+      "bbox_mm": [
+        101.6860914091263,
+        4.0,
+        36.793325381504104
+      ],
+      "local_COM_mm": [
+        47.05192140458899,
+        10.000000000000002,
+        -0.2461450182274459
+      ],
+      "note": ""
+    },
+    {
+      "name": "ForeSpacer9",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1053.4655113960157,
+      "mass_g_PETG_if_printed": 1.33790119947294,
+      "bbox_mm": [
+        8.339921005410279,
+        16.0,
+        14.829197608172478
+      ],
+      "local_COM_mm": [
+        9.000000000000002,
+        1.964426642841796e-16,
+        4.3166800048712436e-16
+      ],
+      "note": ""
+    },
+    {
+      "name": "ForeSpacer54",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1053.465511396016,
+      "mass_g_PETG_if_printed": 1.3379011994729404,
+      "bbox_mm": [
+        8.33992100541029,
+        16.0,
+        14.829197608172507
+      ],
+      "local_COM_mm": [
+        53.99999999999999,
+        2.1499089868011075e-16,
+        4.3166800048712436e-16
+      ],
+      "note": ""
+    },
+    {
+      "name": "WristServo",
+      "kind": "purchased_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7927.56,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        24.572124536214915,
+        28.5,
+        15.973833037554954
+      ],
+      "local_COM_mm": [
+        -3.599999999999999,
+        -29.75,
+        0.0
+      ],
+      "note": "MG90S envelope: verify actual purchased batch and shaft offset"
+    },
+    {
+      "name": "WristHorn",
+      "kind": "purchased_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 473.39551618328966,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        24.0,
+        2.0,
+        16.0
+      ],
+      "local_COM_mm": [
+        1.6309620712858761,
+        -6.999999999999998,
+        -0.03679250832047092
+      ],
+      "note": "Use supplied servo horn; hole geometry MEASURE; do not print splines"
+    },
+    {
+      "name": "WristMountL",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1440.8206434239928,
+      "mass_g_PETG_if_printed": 1.829842217148471,
+      "bbox_mm": [
+        38.63582761943363,
+        3.0,
+        29.71307229063558
+      ],
+      "local_COM_mm": [
+        -6.50442758549104,
+        -14.500000000000014,
+        -0.714463811913294
+      ],
+      "note": ""
+    },
+    {
+      "name": "WristMountR",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2339.4351401944914,
+      "mass_g_PETG_if_printed": 2.971082628047004,
+      "bbox_mm": [
+        38.63582761943363,
+        3.0,
+        29.71307229063558
+      ],
+      "local_COM_mm": [
+        -5.655601778184802,
+        13.500000000000007,
+        -0.4400268216448537
+      ],
+      "note": ""
+    },
+    {
+      "name": "WristOutputYoke",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5497.594628310757,
+      "mass_g_PETG_if_printed": 6.981945177954661,
+      "bbox_mm": [
+        48.0,
+        19.0,
+        24.0
+      ],
+      "local_COM_mm": [
+        18.13455026196912,
+        -1.4087826301163403e-16,
+        6.718644706559302
+      ],
+      "note": "Integrated gripper servo cradle; palm attaches below with two captive M3 screws"
+    },
+    {
+      "name": "WristIdlerPin",
+      "kind": "purchased_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 176.7145867644259,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        5.0,
+        9.0,
+        5.0
+      ],
+      "local_COM_mm": [
+        -4.287150652635674e-17,
+        10.499999999999998,
+        3.6187644375762673e-16
+      ],
+      "note": "5mm short steel pin; retain with washer; clearance bushing in printed wrist support"
+    },
+    {
+      "name": "QuickChangeGripperPalm",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2570.566377849007,
+      "mass_g_PETG_if_printed": 3.2646192998682393,
+      "bbox_mm": [
+        20.0,
+        48.0,
+        4.0
+      ],
+      "local_COM_mm": [
+        26.54001114328957,
+        3.040563418518426e-17,
+        -1.9999999999999996
+      ],
+      "note": "Two M3 captive attachment screws; paired guide slots; test sliding clearance"
+    },
+    {
+      "name": "GripperServo",
+      "kind": "purchased_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7927.559999999996,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        22.799999999999983,
+        12.2,
+        28.5
+      ],
+      "local_COM_mm": [
+        29.4,
+        2.327060263988093e-17,
+        33.24999999999999
+      ],
+      "note": "MG90S vertical spindle; output shaft position UNVERIFIED"
+    },
+    {
+      "name": "TendonSpool",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1587.4860377670927,
+      "mass_g_PETG_if_printed": 2.016107267964208,
+      "bbox_mm": [
+        20.5,
+        20.5,
+        5.0
+      ],
+      "local_COM_mm": [
+        27.999999999999996,
+        1.2444776229915198e-16,
+        50.499999999999986
+      ],
+      "note": "10.25mm nominal pitch radius; 70deg gives 12.52mm takeup each jaw; supplied horn interface MEASURE"
+    },
+    {
+      "name": "JawCarriageL",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 689.2079723112548,
+      "mass_g_PETG_if_printed": 0.8752941248352937,
+      "bbox_mm": [
+        24.0,
+        6.0,
+        10.0
+      ],
+      "local_COM_mm": [
+        39.378608806265746,
+        -17.217641127244917,
+        4.023487890714366
+      ],
+      "note": "Integrated finger and sliding carriage; silicone contact pad projects inward 1.5mm; spring compliance must be bench verified"
+    },
+    {
+      "name": "CompliantPadL",
+      "kind": "purchased_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 390.0,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        10.0,
+        6.5,
+        6.0
+      ],
+      "local_COM_mm": [
+        44.0,
+        -15.749999999999998,
+        5.0
+      ],
+      "note": "Silicone pad with 5mm active-area FSR provision; actual sensor footprint/tail routing MEASURE"
+    },
+    {
+      "name": "TendonL",
+      "kind": "reference",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 18.896752635169896,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        4.518671562420252,
+        6.855270116256122,
+        44.88133434141295
+      ],
+      "local_COM_mm": [
+        31.814456510959843,
+        -14.717763082954537,
+        29.754591478405626
+      ],
+      "note": "Routing reference only; install smooth eyelets and independent 0.4N/mm spring each tendon"
+    },
+    {
+      "name": "JawRetainerL",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 176.0,
+      "mass_g_PETG_if_printed": 0.22352000000000002,
+      "bbox_mm": [
+        11.0,
+        8.0,
+        2.0
+      ],
+      "local_COM_mm": [
+        32.49999999999999,
+        -16.999999999999996,
+        -6.0
+      ],
+      "note": "Captive M3 screws with spacers retain carriage; do not clamp sliding face"
+    },
+    {
+      "name": "JawCarriageR",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 689.2079723112549,
+      "mass_g_PETG_if_printed": 0.8752941248352938,
+      "bbox_mm": [
+        24.0,
+        6.0,
+        10.0
+      ],
+      "local_COM_mm": [
+        39.37860880626573,
+        17.217641127244907,
+        4.023487890714366
+      ],
+      "note": "Integrated finger and sliding carriage; silicone contact pad projects inward 1.5mm; spring compliance must be bench verified"
+    },
+    {
+      "name": "CompliantPadR",
+      "kind": "purchased_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 390.0,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        10.0,
+        6.5,
+        6.0
+      ],
+      "local_COM_mm": [
+        44.0,
+        15.749999999999998,
+        5.0
+      ],
+      "note": "Silicone pad with 5mm active-area FSR provision; actual sensor footprint/tail routing MEASURE"
+    },
+    {
+      "name": "TendonR",
+      "kind": "reference",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 18.896752619293824,
+      "mass_g_PETG_if_printed": null,
+      "bbox_mm": [
+        4.518671562420252,
+        6.855270116256122,
+        44.88133434141295
+      ],
+      "local_COM_mm": [
+        31.81445651091508,
+        14.717763084326108,
+        29.754591462849955
+      ],
+      "note": "Routing reference only; install smooth eyelets and independent 0.4N/mm spring each tendon"
+    },
+    {
+      "name": "JawRetainerR",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 176.0,
+      "mass_g_PETG_if_printed": 0.22352000000000002,
+      "bbox_mm": [
+        11.0,
+        8.0,
+        2.0
+      ],
+      "local_COM_mm": [
+        32.49999999999999,
+        16.999999999999996,
+        -6.0
+      ],
+      "note": "Captive M3 screws with spacers retain carriage; do not clamp sliding face"
+    },
+    {
+      "name": "CounterbalanceAnchor",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2451.0495667735063,
+      "mass_g_PETG_if_printed": 3.1128329498023533,
+      "bbox_mm": [
+        16.0,
+        4.0,
+        40.0
+      ],
+      "local_COM_mm": [
+        8.550237858238897e-19,
+        31.0,
+        99.62957898151252
+      ],
+      "note": "Optional experimental spring; +30mm anchor above shoulder, 25mm moving radius; zero payload credit"
+    },
+    {
+      "name": "CounterbalanceMovingTab",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 443.6831889245021,
+      "mass_g_PETG_if_printed": 0.5634776499341176,
+      "bbox_mm": [
+        12.765086804120926,
+        4.0,
+        14.179300366494019
+      ],
+      "local_COM_mm": [
+        26.08185302482055,
+        25.0,
+        1.2010981374161456e-17
+      ],
+      "note": ""
+    },
+    {
+      "name": "CableClip0",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 224.00000000000009,
+      "mass_g_PETG_if_printed": 0.2844800000000001,
+      "bbox_mm": [
+        10.315597061337751,
+        4.0,
+        11.729810623710861
+      ],
+      "local_COM_mm": [
+        45.000000000000014,
+        22.999999999999996,
+        1.2762608430400799e-17
+      ],
+      "note": "External service loop, 20mm minimum provisional bend radius; restrain away from pitch joints"
+    },
+    {
+      "name": "CableClip1",
+      "kind": "printed",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 224.00000000000009,
+      "mass_g_PETG_if_printed": 0.2844800000000001,
+      "bbox_mm": [
+        11.237262951457524,
+        4.0,
+        9.61494380076698
+      ],
+      "local_COM_mm": [
+        39.99999999999999,
+        22.999999999999996,
+        1.2762608430400799e-17
+      ],
+      "note": "External service loop, 20mm minimum provisional bend radius; restrain away from pitch joints"
+    }
+  ],
+  "printed_mass_g_full_density": 264.2013317893028,
+  "all_solids_valid": true,
+  "release": "PROTOTYPE ONLY: purchased mounting offsets, mechanical continuity and motion collisions require review"
+}

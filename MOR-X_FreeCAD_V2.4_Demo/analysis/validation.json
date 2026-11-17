@@ -1,0 +1,467 @@
+{
+  "home": {
+    "solids_checked": 233,
+    "invalid": [],
+    "multi_solid_parts": [
+      "XA_ShoulderCheekL"
+    ],
+    "bounds_min_max_xyz_mm": [
+      -180.0,
+      261.372,
+      -194.0,
+      194.0,
+      -0.0,
+      306.871
+    ],
+    "mass_kg": 4.3418,
+    "payload_kg": 0.0,
+    "cg_mm": [
+      24.503,
+      -0.613,
+      86.439
+    ],
+    "wheel_only_static_margin_mm": 102.497,
+    "foot_assisted_static_margin_mm": null,
+    "geometric_first_tip_angle_deg": 49.86,
+    "front_edge_margin_mm": 102.5,
+    "left_edge_margin_mm": 172.11,
+    "interference_mm3": [],
+    "errors": [],
+    "arm_internal_overlaps_mm3": [],
+    "arm_errors": [],
+    "nonrolling_ground_clearance_mm": 29.0,
+    "frame_bounds_mm": [
+      -180.0,
+      180.0,
+      -140.0,
+      140.0,
+      66.0,
+      86.0
+    ],
+    "wheels": {
+      "FrontLeft": {
+        "roller_count": 9,
+        "top_slope": 1,
+        "top_axis_xyz": [
+          0.6645,
+          0.7071,
+          0.2418
+        ],
+        "straight_sweep_d_mm": 96.0,
+        "width_mm": 45.0,
+        "floor_z_mm": -0.0,
+        "axial_frame_gap_mm": 9.0,
+        "shaft_engagement_mm": 6.0,
+        "shaft_coupler_interference_mm3": 0.0,
+        "shaft_bracket_interference_mm3": 0.0,
+        "coupler_hub_interference_mm3": 0.0
+      },
+      "FrontRight": {
+        "roller_count": 9,
+        "top_slope": -1,
+        "top_axis_xyz": [
+          0.6645,
+          -0.7071,
+          -0.2418
+        ],
+        "straight_sweep_d_mm": 96.0,
+        "width_mm": 45.0,
+        "floor_z_mm": -0.0,
+        "axial_frame_gap_mm": 9.0,
+        "shaft_engagement_mm": 6.0,
+        "shaft_coupler_interference_mm3": 0.0,
+        "shaft_bracket_interference_mm3": 0.0,
+        "coupler_hub_interference_mm3": 0.0
+      },
+      "RearLeft": {
+        "roller_count": 9,
+        "top_slope": -1,
+        "top_axis_xyz": [
+          0.6645,
+          -0.7071,
+          -0.2418
+        ],
+        "straight_sweep_d_mm": 96.0,
+        "width_mm": 45.0,
+        "floor_z_mm": -0.0,
+        "axial_frame_gap_mm": 9.0,
+        "shaft_engagement_mm": 6.0,
+        "shaft_coupler_interference_mm3": 0.0,
+        "shaft_bracket_interference_mm3": 0.0,
+        "coupler_hub_interference_mm3": 0.0
+      },
+      "RearRight": {
+        "roller_count": 9,
+        "top_slope": 1,
+        "top_axis_xyz": [
+          0.6645,
+          0.7071,
+          0.2418
+        ],
+        "straight_sweep_d_mm": 96.0,
+        "width_mm": 45.0,
+        "floor_z_mm": -0.0,
+        "axial_frame_gap_mm": 9.0,
+        "shaft_engagement_mm": 6.0,
+        "shaft_coupler_interference_mm3": 0.0,
+        "shaft_bracket_interference_mm3": 0.0,
+        "coupler_hub_interference_mm3": 0.0
+      }
+    },
+    "arm_base_mm": [
+      96.0,
+      96.0,
+      5.0
+    ],
+    "arm_source_shape_count": 49,
+    "arm_m4_pattern_gauge_interference_mm3": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "arm_mismatched_original_parts": [],
+    "motor_nominal_pattern_gauge_interference_mm3": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "battery_stack_air_gap_mm": 6.5,
+    "driver_service_clashes": [],
+    "driver_service_errors": [],
+    "reference_bounds_mm": {
+      "DriverCableA": [
+        -28.0,
+        12.0,
+        63.0,
+        87.0,
+        112.0,
+        126.0
+      ],
+      "DriverCableB": [
+        -28.0,
+        12.0,
+        -43.0,
+        -19.0,
+        112.0,
+        126.0
+      ],
+      "MotorLoomR": [
+        -147.0,
+        147.0,
+        -117.0,
+        -107.0,
+        107.0,
+        119.0
+      ],
+      "MotorLoomL": [
+        -147.0,
+        147.0,
+        107.0,
+        117.0,
+        107.0,
+        119.0
+      ],
+      "BatteryService": [
+        -57.0,
+        57.0,
+        -28.0,
+        28.0,
+        11.0,
+        66.0
+      ],
+      "DroneReservation": [
+        -167.5,
+        -63.5,
+        -80.0,
+        80.0,
+        103.0,
+        158.0
+      ]
+    },
+    "trade_study_basis": {
+      "net_bridge_area_mm2": 27877.1124106843,
+      "bridge_cg_x_mm": 108.49086387023617,
+      "cover_mass_kg": 0.0827752524933692,
+      "cover_cg_x_mm": -2.176748479277329
+    }
+  },
+  "stow": {
+    "solids_checked": 233,
+    "invalid": [],
+    "multi_solid_parts": [
+      "XA_ShoulderCheekL"
+    ],
+    "bounds_min_max_xyz_mm": [
+      -180.0,
+      200.683,
+      -194.0,
+      194.0,
+      -0.0,
+      290.909
+    ],
+    "mass_kg": 4.3418,
+    "payload_kg": 0.0,
+    "cg_mm": [
+      22.252,
+      -0.613,
+      86.13
+    ],
+    "wheel_only_static_margin_mm": 104.748,
+    "foot_assisted_static_margin_mm": null,
+    "geometric_first_tip_angle_deg": 50.57,
+    "front_edge_margin_mm": 104.75,
+    "left_edge_margin_mm": 172.11,
+    "interference_mm3": [],
+    "errors": [],
+    "arm_internal_overlaps_mm3": [],
+    "arm_errors": [],
+    "nonrolling_ground_clearance_mm": 29.0
+  },
+  "forward": {
+    "solids_checked": 233,
+    "invalid": [],
+    "multi_solid_parts": [
+      "XA_ShoulderCheekL"
+    ],
+    "bounds_min_max_xyz_mm": [
+      -180.0,
+      332.334,
+      -194.0,
+      194.0,
+      -0.0,
+      244.252
+    ],
+    "mass_kg": 4.3918,
+    "payload_kg": 0.05,
+    "cg_mm": [
+      30.684,
+      -0.606,
+      83.672
+    ],
+    "wheel_only_static_margin_mm": 96.316,
+    "foot_assisted_static_margin_mm": 138.316,
+    "geometric_first_tip_angle_deg": 49.02,
+    "front_edge_margin_mm": 96.32,
+    "left_edge_margin_mm": 172.11,
+    "interference_mm3": [],
+    "errors": [],
+    "arm_internal_overlaps_mm3": [],
+    "arm_errors": [],
+    "nonrolling_ground_clearance_mm": 0.0
+  },
+  "lateral": {
+    "solids_checked": 233,
+    "invalid": [],
+    "multi_solid_parts": [
+      "XA_ShoulderCheekL"
+    ],
+    "bounds_min_max_xyz_mm": [
+      -180.0,
+      192.196,
+      -194.0,
+      224.399,
+      -0.0,
+      244.252
+    ],
+    "mass_kg": 4.3918,
+    "payload_kg": 0.05,
+    "cg_mm": [
+      25.63,
+      7.679,
+      83.672
+    ],
+    "wheel_only_static_margin_mm": 101.37,
+    "foot_assisted_static_margin_mm": 143.37,
+    "geometric_first_tip_angle_deg": 50.46,
+    "front_edge_margin_mm": 101.37,
+    "left_edge_margin_mm": 163.82,
+    "interference_mm3": [],
+    "errors": [],
+    "arm_internal_overlaps_mm3": [],
+    "arm_errors": [],
+    "nonrolling_ground_clearance_mm": 0.0
+  },
+  "wearables": {
+    "Left": {
+      "bounds_mm": [
+        0.0,
+        72.0,
+        -5.0,
+        58.0,
+        0.0,
+        22.75
+      ],
+      "clashes": [],
+      "errors": []
+    },
+    "Right": {
+      "bounds_mm": [
+        0.0,
+        72.0,
+        -5.0,
+        58.0,
+        0.0,
+        22.75
+      ],
+      "clashes": [],
+      "errors": []
+    }
+  },
+  "drive_torque": {
+    "mode_kg": 4.3918,
+    "force_n": 6.7874,
+    "required_per_wheel_nm": 0.1646,
+    "required_per_wheel_with_1_5_margin_nm": 0.2468,
+    "at_60rpm_ideal_wheel_edge_m_s": 0.3016
+  },
+  "step_round_trip": {
+    "Arm_Mount.step": {
+      "solids": 9,
+      "bounds_mm": [
+        53.0,
+        180.0,
+        -139.0,
+        139.0,
+        52.0,
+        161.0
+      ],
+      "invalid_solid_count": 0
+    },
+    "Chassis.step": {
+      "solids": 26,
+      "bounds_mm": [
+        -180.0,
+        180.0,
+        -140.0,
+        140.0,
+        61.0,
+        105.0
+      ],
+      "invalid_solid_count": 0
+    },
+    "Drivetrain.step": {
+      "solids": 60,
+      "bounds_mm": [
+        -174.526,
+        174.526,
+        -194.0,
+        194.0,
+        -0.0,
+        94.116
+      ],
+      "invalid_solid_count": 0
+    },
+    "Electronics.step": {
+      "solids": 78,
+      "bounds_mm": [
+        -55.0,
+        55.0,
+        -112.0,
+        137.0,
+        66.0,
+        138.0
+      ],
+      "invalid_solid_count": 0
+    },
+    "Left_Controller.step": {
+      "solids": 11,
+      "bounds_mm": [
+        0.0,
+        72.0,
+        -5.0,
+        58.0,
+        0.0,
+        22.75
+      ],
+      "invalid_solid_count": 0
+    },
+    "MOR-X_Assembly.step": {
+      "solids": 228,
+      "bounds_mm": [
+        -180.0,
+        261.372,
+        -194.0,
+        194.0,
+        -0.0,
+        306.871
+      ],
+      "invalid_solid_count": 0
+    },
+    "Right_Controller.step": {
+      "solids": 11,
+      "bounds_mm": [
+        0.0,
+        72.0,
+        -5.0,
+        58.0,
+        0.0,
+        22.75
+      ],
+      "invalid_solid_count": 0
+    },
+    "Storage_Cradle.step": {
+      "solids": 5,
+      "bounds_mm": [
+        -175.0,
+        -56.0,
+        -88.0,
+        88.0,
+        86.0,
+        112.0
+      ],
+      "invalid_solid_count": 0
+    },
+    "X-ARM_Integrated.step": {
+      "solids": 50,
+      "bounds_mm": [
+        -48.0,
+        153.372,
+        -67.9,
+        48.0,
+        0.0,
+        215.871
+      ],
+      "invalid_solid_count": 0
+    }
+  },
+  "stl_round_trip": {
+    "battery_tray.stl": {
+      "facets": 2140,
+      "closed_solid": true
+    },
+    "drone_tray.stl": {
+      "facets": 2140,
+      "closed_solid": true
+    },
+    "electronics_cover.stl": {
+      "facets": 2364,
+      "closed_solid": true
+    },
+    "electronics_guard.stl": {
+      "facets": 128,
+      "closed_solid": true
+    },
+    "Wearable_Left_wearable_base.stl": {
+      "facets": 3528,
+      "closed_solid": true
+    },
+    "Wearable_Left_wearable_lid.stl": {
+      "facets": 3568,
+      "closed_solid": true
+    },
+    "Wearable_Right_wearable_base.stl": {
+      "facets": 3528,
+      "closed_solid": true
+    },
+    "Wearable_Right_wearable_lid.stl": {
+      "facets": 3568,
+      "closed_solid": true
+    }
+  }
+}

@@ -1,0 +1,190 @@
+"""Launch FreeCAD with this macro and MORX_DEMO_ROOT set to the staging directory."""
+import os
+import json
+import re
+import traceback
+from pathlib import Path
+
+import FreeCAD as App
+import FreeCADGui as Gui
+from FreeCAD import Vector as V
+
+ROOT = Path(os.environ['MORX_DEMO_ROOT'])
+RENDERS = ROOT / 'renders'
+FRAME_DIR = RENDERS / 'animation_frames'
+LOG = ROOT / 'analysis/freecad_visuals.log'
+D = json.loads((ROOT / 'source/parameters.json').read_text(encoding='utf8'))
+RENDERS.mkdir(exist_ok=True)
+FRAME_DIR.mkdir(exist_ok=True)
+LOG.parent.mkdir(exist_ok=True)
+App.ParamGet('User parameter:BaseApp/Preferences/Document').SetInt('CountBackupFiles', 0)
+
+
+def log(text):
+    with LOG.open('a', encoding='utf8') as fh:
+        print(text, file=fh)
+    App.Console.PrintMessage(text + '\n')
+
+
+def iter_shapes(doc):
+    return [obj for obj in doc.Objects if hasattr(obj, 'DisplayRGB')]
+
+
+def presentation(doc):
+    # Headless-saved App::Part parents open hidden. Enable them before their leaves.
+    for obj in doc.Objects:
+        if obj.TypeId == 'App::Part':
+            obj.ViewObject.Visibility = True
+    for obj in iter_shapes(doc):
+        view = obj.ViewObject
+        rgb = tuple(float(v) for v in obj.DisplayRGB.split(','))
+        view.ShapeColor = rgb
+        view.LineColor = tuple(max(.06, c * .46) for c in rgb)
+        view.LineWidth = 1.15
+        view.DisplayMode = 'Flat Lines'
+        view.Transparency = 82 if obj.AnalysisRole == 'reference' else 0
+        view.Visibility = obj.AnalysisRole != 'reference'
+    doc.recompute()
+
+
+def show(doc, include=None, hide=(), references=()):
+    for obj in iter_shapes(doc):
+        ref = obj.AnalysisRole == 'reference'
+        obj.ViewObject.Visibility = (obj.Name in references) if ref else (
+            (include is None or any(re.search(p, obj.Name) for p in include)) and
+            not any(re.search(p, obj.Name) for p in hide))
+    Gui.updateGui()
+
+
+def snap(doc, filename, view='iso', fit=True, size=(1580, 1080)):
+    Gui.activateView('Gui::View3DInventor', False)
+    av = Gui.getDocument(doc.Name).activeView()
+    if view == 'front':
+        av.viewRight()  # +X view looking aft
+    elif view == 'rear':
+        av.viewLeft()
+    elif view == 'side':
+        av.viewFront()  # -Y view of the right side
+    elif view == 'top':
+        av.viewTop()
+    elif view == 'below':
+        av.viewBottom()
+    else:
+        av.viewAxonometric()
+    if fit:
+        av.fitAll()
+    Gui.updateGui()
+    av.saveImage(str(filename), *size, 'White')
+    if not filename.exists() or filename.stat().st_size < 1000:
+        raise OSError(f'Screenshot missing or empty: {filename}')
+    log(filename.name)
+
+
+def save_native(path, screenshots=None):
+    doc = App.openDocument(str(path))
+    presentation(doc)
+    if screenshots:
+        screenshots(doc)
+    show(doc, references=('DroneReservation',) if doc.getObject('DroneReservation') else ())
+    av = Gui.getDocument(doc.Name).activeView()
+    av.viewAxonometric()
+    av.fitAll()
+    doc.recompute()
+    doc.save()
+    App.closeDocument(doc.Name)
+
+
+def hero(doc):
+    show(doc, references=('DroneReservation',))
+    for name, view in [('01_isometric', 'iso'), ('02_top', 'top'), ('03_front', 'front'), ('04_side', 'side'), ('05_rear', 'rear')]:
+        snap(doc, RENDERS / f'{name}.png', view)
+    show(doc, include=('^SideRail', '^Crossmember', '^Angle', '^LowerDeck', '^Skid'))
+    snap(doc, RENDERS / 'assembly_01_frame.png')
+    show(doc, include=('^SideRail', '^Crossmember', '^Angle', '^LowerDeck', '^Skid', 'Front(?:Left|Right)', 'Rear(?:Left|Right)'))
+    snap(doc, RENDERS / 'assembly_02_drivetrain.png')
+    show(doc, hide=('^XA_', '^ArmBridge', '^Foot', '^Cradle', '^ElectronicsCover'))
+    snap(doc, RENDERS / 'assembly_03_electronics.png')
+    show(doc, hide=('^XA_', '^Cradle'))
+    snap(doc, RENDERS / 'assembly_04_bridge_and_feet.png')
+    show(doc, references=('DroneReservation',))
+    snap(doc, RENDERS / 'assembly_05_arm_and_storage.png')
+    show(doc, include=('^HubFrontLeft$', '^RollerFrontLeft'))
+    snap(doc, RENDERS / '09_mecanum_detail.png')
+    show(doc, include=('^(?:Motor|Shaft|Encoder|Coupler).*FrontLeft$'))
+    snap(doc, RENDERS / '10_motor_and_coupler.png')
+    show(doc, include=('^DRV', '^DrvStandoff', '^(ESP32|IMU|Buck|Monitor|Fuse|XT60)$', '^Cutoff', '^ElectronicsDeck$'),
+         references=('DriverCableA', 'DriverCableB'))
+    snap(doc, RENDERS / '11_electronics_layout.png', 'top')
+    show(doc, include=('^Battery', '^Strap', '^LowerDeck$', '^SkidTie'))
+    snap(doc, RENDERS / '12_battery_layout.png')
+    show(doc, include=('^ArmBridge$', '^Foot', '^XA_BasePlate$', '^SideRail', '^Crossmember[34]$'))
+    snap(doc, RENDERS / '13_arm_reinforcement.png')
+
+
+def exploded(doc):
+    show(doc, references=('DroneReservation',))
+    snap(doc, ROOT / 'exploded/01_exploded.png')
+    d = D['design']
+    arm_home = (*d['arm_mount_xy'], d['rail_bottom_z'] + D['specified']['rail_section'] + d['arm_bridge_t'])
+    tracks = {
+        'BatteryBay': (0, 1, (0, 0, 0)), 'ElectronicsBay': (2, 3, (0, 0, 0)),
+        'ArmSupport': (3, 4, (0, 0, 0)), 'XArm': (4, 5, arm_home),
+        'DroneCradle': (4, 5, (0, 0, 0)),
+    }
+    for key in ('FrontLeft', 'FrontRight', 'RearLeft', 'RearRight'):
+        for name in (key, 'Wheel' + key, 'Coupler' + key):
+            tracks[name] = (1, 2, (0, 0, 0))
+    capture = []
+    for name, (start, stop, assembled) in tracks.items():
+        obj = doc.getObject(name)
+        origin = obj.Placement
+        # Modular offsets may appear in a BRep's Placement as opposed to its geometry.
+        goal = V(*assembled)
+        if obj.Name.startswith('Coupler'):
+            goal = origin.Base - V(0, 24 if 'Left' in obj.Name else -24, 0)
+        capture.append((obj, origin, goal, start, stop))
+    av = Gui.getDocument(doc.Name).activeView()
+    camera = av.getCameraOrientation()
+    for i in range(61):
+        for obj, origin, goal, start, stop in capture:
+            frac = max(0, min(1, (i / 10 - start) / (stop - start)))
+            easing = frac * frac * (3 - 2 * frac)
+            obj.Placement = App.Placement(origin.Base + (goal - origin.Base) * easing, origin.Rotation)
+        doc.recompute()
+        av.setCameraOrientation(camera.Q)
+        Gui.updateGui()
+        av.saveImage(str(FRAME_DIR / f'frame_{i:03}.png'), 920, 640, 'White')
+    for obj, origin, _, _, _ in capture:
+        obj.Placement = origin
+    doc.recompute()
+    log('61 animation frames')
+
+
+def main():
+    master = ROOT / 'freecad/MOR-X_MASTER.FCStd'
+    save_native(master, hero)
+    for stem, image in [('STOW', '06_arm_stowed'), ('FORWARD', '07_arm_forward'), ('LATERAL', '08_arm_lateral')]:
+        save_native(ROOT / 'freecad/x-arm' / f'MOR-X_ARM_{stem}.FCStd',
+                    lambda doc: snap(doc, RENDERS / f'{image}.png'))
+    save_native(ROOT / 'exploded/MOR-X_EXPLODED.FCStd', exploded)
+    for directory in ('chassis', 'drivetrain', 'electronics', 'drone_cradle', 'x-arm', 'wearable_controllers'):
+        for path in sorted((ROOT / 'freecad' / directory).glob('*.FCStd')):
+            if path.stem.startswith('MOR-X_ARM'):
+                continue
+            screenshot = (lambda doc, stem=path.stem: snap(doc, RENDERS / f'{stem}.png')) if directory == 'wearable_controllers' else None
+            save_native(path, screenshot)
+    doc = App.openDocument(str(master))
+    av = Gui.getDocument(doc.Name).activeView()
+    av.viewAxonometric()
+    av.fitAll()
+    Gui.updateGui()
+    log('COMPLETE: master reopened in native FreeCAD GUI.')
+
+
+try:
+    LOG.parent.mkdir(exist_ok=True)
+    LOG.write_text('', encoding='utf8')
+    main()
+except Exception:
+    log(traceback.format_exc())
+    raise

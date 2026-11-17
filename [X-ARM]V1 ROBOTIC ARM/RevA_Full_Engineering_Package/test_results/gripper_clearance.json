@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "method": "6 BRep closure samples HOME; 0.05mm3 overlap threshold",
+  "samples": [
+    {
+      "stroke_each_mm": 0,
+      "pad_gap_mm": 25,
+      "intersections": []
+    },
+    {
+      "stroke_each_mm": 2.5,
+      "pad_gap_mm": 20.0,
+      "intersections": []
+    },
+    {
+      "stroke_each_mm": 5,
+      "pad_gap_mm": 15,
+      "intersections": []
+    },
+    {
+      "stroke_each_mm": 7.5,
+      "pad_gap_mm": 10.0,
+      "intersections": []
+    },
+    {
+      "stroke_each_mm": 10,
+      "pad_gap_mm": 5,
+      "intersections": []
+    },
+    {
+      "stroke_each_mm": 12.5,
+      "pad_gap_mm": 0.0,
+      "intersections": []
+    }
+  ],
+  "limitations": "Ideal straight jaw translation only; no spring, tendon deformation, screws, object contact or asymmetric motion."
+}

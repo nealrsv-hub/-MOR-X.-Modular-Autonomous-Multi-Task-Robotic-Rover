@@ -1,0 +1,66 @@
+{
+  "samples": 45,
+  "events": [
+    {
+      "pose_deg": [
+        50.0,
+        5.0,
+        0.0,
+        -5.0,
+        0.0
+      ],
+      "external_mm3": [],
+      "internal_mm3": [
+        [
+          "XA_YawStopM1",
+          "XA_ShoulderCheekL",
+          1.357
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "pose_deg": [
+        55.0,
+        5.0,
+        0.0,
+        -5.0,
+        0.0
+      ],
+      "external_mm3": [],
+      "internal_mm3": [
+        [
+          "XA_YawStopM1",
+          "XA_ShoulderCheekL",
+          12.005
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "pose_deg": [
+        60.0,
+        5.0,
+        0.0,
+        -5.0,
+        0.0
+      ],
+      "external_mm3": [],
+      "internal_mm3": [
+        [
+          "XA_YawStopM1",
+          "XA_ShoulderCheekL",
+          6.086
+        ]
+      ],
+      "errors": []
+    }
+  ],
+  "path": [
+    "arm_stow",
+    "arm_original_pose",
+    "arm_front_extension",
+    "arm_lateral_extension"
+  ],
+  "max_joint_increment_deg": 5
+}

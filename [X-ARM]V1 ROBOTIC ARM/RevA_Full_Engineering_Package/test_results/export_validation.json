@@ -1,0 +1,195 @@
+{
+  "status": "PASS",
+  "STL_meshes": [
+    {
+      "name": "BasePlate",
+      "facets": 4076,
+      "closed_solid_mesh": true,
+      "sha256": "d0b03ad1f1f609477b6af1fa81878e6452eae66f79670904523e6278e1772890"
+    },
+    {
+      "name": "YawServoCradle",
+      "facets": 2064,
+      "closed_solid_mesh": true,
+      "sha256": "9e1948b308601992a3c133ac61eb2b130f993518c9982a261ffb46e7835d704d"
+    },
+    {
+      "name": "YawBearingLower",
+      "facets": 1008,
+      "closed_solid_mesh": true,
+      "sha256": "b33202920be9dfabac1efa4daebc5696338400e25b20ba74cc2b0e9485ff8096"
+    },
+    {
+      "name": "YawTurntable",
+      "facets": 3076,
+      "closed_solid_mesh": true,
+      "sha256": "b7681029598def2303f5e0650803d37912dde68636429b6ec6ad729cdc2f7f7b"
+    },
+    {
+      "name": "YawStopM1",
+      "facets": 12,
+      "closed_solid_mesh": true,
+      "sha256": "61f7e531ec375e0a2a22e4615035c29f4abfe1e471b0f66524df1a413492745d"
+    },
+    {
+      "name": "YawStop1",
+      "facets": 12,
+      "closed_solid_mesh": true,
+      "sha256": "61f7e531ec375e0a2a22e4615035c29f4abfe1e471b0f66524df1a413492745d"
+    },
+    {
+      "name": "ShoulderCheekL",
+      "facets": 1568,
+      "closed_solid_mesh": true,
+      "sha256": "9db2e3dbfe8707d404276a8ab20cc8deb14009a5906ff72e09b3e5519ec8dfc4"
+    },
+    {
+      "name": "ShoulderCheekR",
+      "facets": 2072,
+      "closed_solid_mesh": true,
+      "sha256": "48a83b3c0c9c225b32bfaccff6d20449ac8afddd5a8f80570d8205d5c0ae4bb1"
+    },
+    {
+      "name": "UpperRailL",
+      "facets": 6576,
+      "closed_solid_mesh": true,
+      "sha256": "2a1f97a6a834b75b54452aa2a6011d8ae1f1415a6fc679e4ec768f6568beb9ae"
+    },
+    {
+      "name": "UpperRailR",
+      "facets": 6576,
+      "closed_solid_mesh": true,
+      "sha256": "7b50d044c05bc3e5454595fadd3df24302e9ffc2162dfa64bcb9f2d1ea1a70ce"
+    },
+    {
+      "name": "UpperSpacer9",
+      "facets": 1028,
+      "closed_solid_mesh": true,
+      "sha256": "a9383c1ccce43dda42e7851f0cad08d5a0169389e4da91e9f5e7ec67d5229cec"
+    },
+    {
+      "name": "UpperSpacer69",
+      "facets": 1028,
+      "closed_solid_mesh": true,
+      "sha256": "824e7aa49c099429914dfbfb96b48fa95d5abcdc2565c9121a30e37be543f58c"
+    },
+    {
+      "name": "ElbowMountL",
+      "facets": 1388,
+      "closed_solid_mesh": true,
+      "sha256": "e6940e5ee97baaeb11c5c8d151941e5dd50e684e68d6218ec9baca53b29d97d9"
+    },
+    {
+      "name": "ElbowMountR",
+      "facets": 1536,
+      "closed_solid_mesh": true,
+      "sha256": "51b1db535c362e8cecc6717355f359c2e5cd99f176fd5f3061cc65af11c8d2aa"
+    },
+    {
+      "name": "ForearmRailL",
+      "facets": 5964,
+      "closed_solid_mesh": true,
+      "sha256": "191dcc53017ac27cf89802fe355816558ecd267f92eaefc909635b9754701053"
+    },
+    {
+      "name": "ForearmRailR",
+      "facets": 5964,
+      "closed_solid_mesh": true,
+      "sha256": "9209ea124a058429efae0965620e8652b1efcfe03934a7d2cc17ae5b4c6b9207"
+    },
+    {
+      "name": "ForeSpacer9",
+      "facets": 1028,
+      "closed_solid_mesh": true,
+      "sha256": "2c25945aeb1057e6d7caedd4c3c65f2f3e4924587c92761362c92b2b67dce59b"
+    },
+    {
+      "name": "ForeSpacer54",
+      "facets": 1028,
+      "closed_solid_mesh": true,
+      "sha256": "a402314f7b8076c72da09d32f23574d6ef3f31dea6b966d9e69683899fe851bd"
+    },
+    {
+      "name": "WristMountL",
+      "facets": 912,
+      "closed_solid_mesh": true,
+      "sha256": "40156b1c533142cd3ee7b385fc96c16fc1cb7e92674baefc96d28c5dc4ea4c38"
+    },
+    {
+      "name": "WristMountR",
+      "facets": 1400,
+      "closed_solid_mesh": true,
+      "sha256": "735b6136369eb7e826c878d8177fabdb845d623b0c2dd0742c91f137da94e8ad"
+    },
+    {
+      "name": "WristOutputYoke",
+      "facets": 2624,
+      "closed_solid_mesh": true,
+      "sha256": "b60a227b6c7f637878154bae950a1d400770883c4e1ce1a5338bd57fbe106f35"
+    },
+    {
+      "name": "QuickChangeGripperPalm",
+      "facets": 1068,
+      "closed_solid_mesh": true,
+      "sha256": "a4c7a51c3a2a031fa49267951dd7550c34b22f3eb01e87613aed212135be596d"
+    },
+    {
+      "name": "TendonSpool",
+      "facets": 1008,
+      "closed_solid_mesh": true,
+      "sha256": "b419af9f9be817ec898778ad97c70110f92834e0ccbc5443a3e65e28455129f1"
+    },
+    {
+      "name": "JawCarriageL",
+      "facets": 1056,
+      "closed_solid_mesh": true,
+      "sha256": "cc63410c4d251737cf32267ad5af390be09169574377c0dcc5f04496cf025f25"
+    },
+    {
+      "name": "JawRetainerL",
+      "facets": 12,
+      "closed_solid_mesh": true,
+      "sha256": "5eb9e94dd9046c7a25e98f95ccf81d1128d3278e9f2f120f79b126366213cb5e"
+    },
+    {
+      "name": "JawCarriageR",
+      "facets": 1056,
+      "closed_solid_mesh": true,
+      "sha256": "c384b1f997035eb69b8b46e1c011c5cc7ef11262b615d3acd9c71462de46a144"
+    },
+    {
+      "name": "JawRetainerR",
+      "facets": 12,
+      "closed_solid_mesh": true,
+      "sha256": "5eb9e94dd9046c7a25e98f95ccf81d1128d3278e9f2f120f79b126366213cb5e"
+    },
+    {
+      "name": "CounterbalanceAnchor",
+      "facets": 1536,
+      "closed_solid_mesh": true,
+      "sha256": "e9901f8bdd827dc2f10b7f57c80b7daedcd3222deaf57a568fa89c6c1f733753"
+    },
+    {
+      "name": "CounterbalanceMovingTab",
+      "facets": 520,
+      "closed_solid_mesh": true,
+      "sha256": "58872330f3aee0539da9b9dbd4b2aedce7ac74f58a15db0aca6ece755588bd40"
+    },
+    {
+      "name": "CableClip0",
+      "facets": 32,
+      "closed_solid_mesh": true,
+      "sha256": "fb13170c36a1f9bde22d38038ea221b5d0ced8352b1a5ea7dbeaeeb6aa89fc54"
+    },
+    {
+      "name": "CableClip1",
+      "facets": 32,
+      "closed_solid_mesh": true,
+      "sha256": "fb13170c36a1f9bde22d38038ea221b5d0ced8352b1a5ea7dbeaeeb6aa89fc54"
+    }
+  ],
+  "STEP_valid": true,
+  "STEP_solids": 50,
+  "native_shape_objects": 49,
+  "limitations": "Closed solid tessellations only; not a slicer/support, minimum-wall, tolerance or printer qualification."
+}

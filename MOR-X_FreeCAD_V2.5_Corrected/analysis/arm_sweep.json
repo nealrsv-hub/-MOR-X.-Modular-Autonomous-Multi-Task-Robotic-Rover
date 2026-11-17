@@ -1,0 +1,44 @@
+{
+  "tolerance_mm3": 0.05,
+  "yaw_step_deg": 1,
+  "pitch_transition_step_max_deg": 5,
+  "excluded": [
+    "symbolic tendons",
+    "non-solid packaging envelopes",
+    "unmodeled fasteners and flexible cables"
+  ],
+  "tests": [
+    {
+      "test": "Yaw \u221280\u00b0 to +80\u00b0, stow pitch",
+      "samples": 161,
+      "events": []
+    },
+    {
+      "test": "Yaw \u221280\u00b0 to +80\u00b0, home pitch",
+      "samples": 161,
+      "events": []
+    },
+    {
+      "test": "Yaw \u221280\u00b0 to +80\u00b0, forward pitch",
+      "samples": 161,
+      "events": []
+    },
+    {
+      "test": "Stow \u2192 home \u2192 forward at fixed -80\u00b0 yaw",
+      "samples": 28,
+      "events": []
+    },
+    {
+      "test": "Stow \u2192 home \u2192 forward at fixed 0\u00b0 yaw",
+      "samples": 28,
+      "events": []
+    },
+    {
+      "test": "Stow \u2192 home \u2192 forward at fixed 80\u00b0 yaw",
+      "samples": 28,
+      "events": []
+    }
+  ],
+  "samples": 567,
+  "events": 0
+}

@@ -1,0 +1,32 @@
+# Assembly and manufacturing checklist
+
+**Release state: engineering prototype, not ready for final printing/purchasing or energizing.** The CAD depicts all five actuator locations, structural links and gripper. Unknown servo interfaces, retaining hardware, cable/FSR routing and mechanical stops prevent a production-release claim. Follow the interface register before producing the full set.
+
+1. Measure the actual positional servos: case and ear dimensions, ear hole centers, shaft location relative to case, usable angular range, spline/horn geometry, center screw and cable exit. Record photos/dimensions in `mechanical/purchased_measurements.csv`. Do not use a printed spline. Confirm all five motors are positional.
+2. Update the parametric generator and parameters, regenerate FCStd/STEP/STL and drawings. Parameter metadata in FCStd is descriptive; changing it alone does not regenerate shapes. The Python source is the editable parametric definition. Native solids are independently editable BReps, not a fully constrained Assembly-workbench mechanism.
+3. Print fit coupons first: 16.1/16.2/16.3mm bearing seats; 3.2/3.4/3.6mm screw holes; 5.1/5.3/5.5mm shafts. Measure after cooling. Target at least 0.3mm sliding clearance per side, then tune for actual printer; do not force-fit printed bearing seats.
+4. PETG starting process: 0.4mm nozzle, 0.2mm layers, 4–5 perimeters, 5 top/bottom layers, locally solid fastener areas. These are trial settings, not validated strength. Print rails flat on their large X-Z face (rotate STL: thin Y dimension along printer Z); STL minimum-Z translation is not automatic optimal print orientation. Print bracket cheeks flat, avoid supports in bearing seats. No layer bond should be the sole tensile path of a joint.
+5. Fit the yaw servo into its cradle; bolt cradle/base and output horn using measured mounting holes. The yaw bearing is a printed thrust ring with a PTFE washer, not a precision rolling bearing. Fasten the turntable to the supplied horn through an adapter drilled to its measured pattern. The central cable hole is reserved; use external flexible service loop if shaft/horn blocks it.
+6. Bolt shoulder cheeks through their foot holes to the turntable. Fit shoulder servo on the slotted ear plate; install opposed 625 bearing, 5mm pin and axial washers/retainers. Align shaft and bearing axes with a straight gauge rod before tightening. Servo output should transmit torque; the opposed bearing shares radial/bending support.
+7. Bolt upper rail pairs to their spacers. End reinforcement pads accept elbow bracket screws. Fit elbow servo/horn and opposed bearing. Fit the narrower forearm pair and spacers, then wrist mounts, servo and idler pin. Purchase final bolt lengths after the actual stackup is measured; the CAD omits many screw heads/nuts and does not certify tool access.
+8. Attach the integrated wrist yoke/gripper-servo cradle, then captive-screw palm. Install paired sliding jaw carriages, retainers and spacers: screws must not clamp sliding faces. Use lubricious washers and smooth guide slots. Thread separate tendons through smooth eyelets to each jaw; use return springs to open. Attach spool to measured supplied servo horn; 10.25mm effective radius gives ~12.52mm tendon take-up per jaw over 70deg. Nominal pad opening is 25mm before compliance/tendon stretch.
+9. Each jaw needs an independently calibrated series compliance element. A 0.4N/mm trial spring reaches 1.2N at 3mm, but **a spring does not cap force**: force continues rising and coil bind can transfer full servo load. A torque-limited slip connection is an experiment, not a validated clutch in this CAD. Cap allowed closure physically and test sensor failure before load trials. Do not claim passive overload protection until demonstrated.
+10. Fit protruding silicone pads; one accepts a small FSR sensing area behind its contact surface. Actual FSR body, tail and insulation routing are not dimension-verified. Keep sensing stacks free from screw preload. Add external cable clips and loose service loops; verify no rubbing at every pitch/yaw angle and no snagging near wheels/sensors.
+11. Optional counterbalance: fixed anchor 30mm above shoulder, moving anchor radius25mm. Trial k=0.30N/mm and free length28mm predict only ~0.064Nm assistance at horizontal, and tension falls near vertical. It is not enough to resolve the shoulder torque deficit. Measure force/displacement, add a guard and a tether, check over-center behavior. Zero assistance is credited in ratings or controller.
+12. Manually check home/stow with power disconnected and arm supported. Install a removable cradle/strap for rover transport. Software stow is not a mechanical lock. Yaw lug/stops are modeled; final stop fasteners and **pitch hard-stop geometry remain a release task** after actual servo travel measurements. Never rely on the servo's internal hard stop.
+
+## Progressive physical qualification (NOT RUN)
+
+| Test | Method | Provisional acceptance |
+|---|---|---|
+| Fit | Dry assembly with measured parts | No forced fits; bearing rotation free; joint play measured and recorded |
+| Power | Dummy load, then one servo at a time | 5V servo rail remains within actual motor tolerance; no logic resets; fuse/cutoff works |
+| Calibration | Horn off, pulse center and direction test | No travel-stop contact; measured pulse endpoints recorded; PWM on scope |
+| STOP / loss | Send STOP and unplug command link while supported | No further commanded movement; faults latch; cutoff independently removes power |
+| Payload | 0g then 25g then 50g, approved near-torso poses | 30 cycles, no slip/structural damage, no excessive heating; 50g horizontal prohibited by present screen |
+| Thermal | Initially 5s hold, 20s rest; monitor case and rail current | Abort at 45C case or rapid rise pending actual motor spec; this is an operating test threshold, not a thermal rating |
+| Grip | Known objects, rigid/compliant pad comparison | Hold 50g for 5s with 2x slip margin target; no sensor-failure over-compression |
+| Stow | Repeated manual then powered cycles | No cable/servo/screw collision, positive transport restraint |
+| Rover | Actual support polygon and measured CG | Static restoring/overturning moment >=1.5 on level ground; rover stationary |
+
+Stop on any FAIL. The 100g stretch payload has no physical authorization or validation. No print, purchase, flash, or powered motion was performed in this workflow.

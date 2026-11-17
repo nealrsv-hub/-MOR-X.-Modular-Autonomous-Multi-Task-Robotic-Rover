@@ -1,0 +1,10 @@
+{
+  "report": "reports/final_engineering_report.md",
+  "printed_parts": 31,
+  "component_objects": 49,
+  "printed_mass_g": 264.2013317893028,
+  "budget_INR": 7877.0,
+  "pytest_cases": 24,
+  "failed_pytests": 0,
+  "matrix_rows": 20
+}

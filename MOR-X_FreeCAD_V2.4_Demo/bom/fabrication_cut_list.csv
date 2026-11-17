@@ -1,0 +1,16 @@
+material,stock_or_piece,cut_order,qty,finished_length_mm,finished_width_mm,thickness_mm,kerf_each_mm,allowance_mm,offcut_after_bar_mm,drawing_or_notes
+Aluminium 2020,1000 mm bar A,1,1,360,20,20,3,,,Left longitudinal rail
+Aluminium 2020,1000 mm bar A,2,1,240,20,20,3,,,Rear crossmember
+Aluminium 2020,1000 mm bar A,3,1,240,20,20,3,,,Rear inner crossmember
+Aluminium 2020,1000 mm bar A,total,3,840,20,20,,5,146,Keep end allowance separate from kerf
+Aluminium 2020,1000 mm bar B,1,1,360,20,20,3,,,Right longitudinal rail
+Aluminium 2020,1000 mm bar B,2,1,240,20,20,3,,,Front inner crossmember
+Aluminium 2020,1000 mm bar B,3,1,240,20,20,3,,,Front crossmember
+Aluminium 2020,1000 mm bar B,total,3,840,20,20,,5,146,Keep end allowance separate from kerf
+Aluminium sheet,Lower deck,review,1,120,184,2,,,,MX24-101
+Aluminium plate,Skid tie,review,2,32,170,3,,,,MX24-102
+Aluminium sheet,Electronics deck,review,1,107,276,2,,,,MX24-103
+Aluminium bend stock,Motor bracket,review,4,40,14,3,,,,MX24-104; formed envelope height 37 mm; flat length TBD pending alloy and bend tooling
+Aluminium plate,Arm bridge,review,1,111,278,5,,,,MX24-105
+Aluminium plate,Stabilizer plate,review,2,32,22,4,,,,MX24-106
+Aluminium sheet,Cutoff plate,review,1,50,24,2,,,,MX24-107

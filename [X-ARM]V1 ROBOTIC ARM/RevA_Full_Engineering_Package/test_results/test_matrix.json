@@ -1,0 +1,202 @@
+[
+  {
+    "test": "Native CAD solid validity",
+    "tool": "FreeCAD 1.1.4",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "cad/build_freecad.py",
+    "status": "PASS",
+    "evidence": "test_results/cad_validation.json",
+    "limitations": "Generated BReps, not constrained assembly or verified purchased fits",
+    "followup": ""
+  },
+  {
+    "test": "Native / STEP / STL reopening",
+    "tool": "FreeCAD / Mesh",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "cad/check_exports.py",
+    "status": "PASS",
+    "evidence": "test_results/export_validation.json",
+    "limitations": "Native object count, STEP validity and closed STL solids; no slicer/printer qualification",
+    "followup": ""
+  },
+  {
+    "test": "HOME collision",
+    "tool": "FreeCAD",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "all-pairs Boolean common",
+    "status": "PASS",
+    "evidence": "test_results/cad_interference.json",
+    "limitations": "0.05mm3 threshold; excludes unmodeled screws/cables and measured purchased details",
+    "followup": "Manual full-travel check and tolerance audit"
+  },
+  {
+    "test": "HOME-STOW collision",
+    "tool": "FreeCAD",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "21 poses",
+    "status": "PASS",
+    "evidence": "test_results/cad_motion.json",
+    "limitations": "0.05mm3 threshold; excludes unmodeled screws/cables and measured purchased details",
+    "followup": "Manual full-travel check and tolerance audit"
+  },
+  {
+    "test": "Jaw stroke collision",
+    "tool": "FreeCAD",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "6 symmetric closure poses",
+    "status": "PASS",
+    "evidence": "test_results/gripper_clearance.json",
+    "limitations": "0.05mm3 threshold; excludes unmodeled screws/cables and measured purchased details",
+    "followup": "Manual full-travel check and tolerance audit"
+  },
+  {
+    "test": "Upper rail FEA",
+    "tool": "Gmsh / CalculiX 2.21",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "mechanical/run_fea.py",
+    "status": "PASS",
+    "evidence": "test_results/fea_results.json",
+    "limitations": "3mm/2mm C3D10, isotropic PETG, ideal fixed end; displacement convergence only",
+    "followup": "Coupon calibration, creep, bolts and bracket analysis"
+  },
+  {
+    "test": "Forearm rail FEA",
+    "tool": "Gmsh / CalculiX 2.21",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "mechanical/run_fea.py --component forearm",
+    "status": "PASS",
+    "evidence": "test_results/fea_forearm_results.json",
+    "limitations": "3mm/2mm C3D10, isotropic PETG, ideal fixed end; displacement convergence only",
+    "followup": "Coupon calibration, creep, bolts and bracket analysis"
+  },
+  {
+    "test": "50g horizontal torque",
+    "tool": "Python statics",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "mechanical/analyze.py",
+    "status": "FAIL",
+    "evidence": "test_results/engineering.json",
+    "limitations": "Shoulder exceeds assumed 30% stall usable torque; no spring credit",
+    "followup": "Restrict reach or redesign shoulder and requalify"
+  },
+  {
+    "test": "MuJoCo statics and trajectory",
+    "tool": "MuJoCo 4.0.1",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "simulations/run_mujoco.py",
+    "status": "PASS",
+    "evidence": "test_results/mujoco_results.json",
+    "limitations": "Approximate masses/inertia and capsules; no validated grasp or rover dynamics",
+    "followup": ""
+  },
+  {
+    "test": "Python kinematics and delivery checks",
+    "tool": "pytest",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "python -m pytest tests --junitxml=test_results/pytest.xml",
+    "status": "PASS",
+    "evidence": "test_results/pytest.xml",
+    "limitations": "24 cases; includes randomized FK/IK, boundaries, trajectories and artifact consistency",
+    "followup": ""
+  },
+  {
+    "test": "Controller / mock MOR-X",
+    "tool": "g++",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "g++ -std=c++11 -Wall -Wextra -Werror tests/test_core.cpp; test_core",
+    "status": "PASS",
+    "evidence": "test_results/native_core.log",
+    "limitations": "Same controller header; mocked heartbeat/stationary/FSR; no serial electrical test",
+    "followup": ""
+  },
+  {
+    "test": "Stored pick/place command sequence",
+    "tool": "g++ portable controller",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "tests/mock_mor_x.cpp reads control/pick_place_commands.txt",
+    "status": "PASS",
+    "evidence": "test_results/mock_mor_x.log",
+    "limitations": "Eight commands and time-based motion; no object contact, serial hardware or validated grasp",
+    "followup": ""
+  },
+  {
+    "test": "AVR compilation",
+    "tool": "Arduino CLI",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "arduino-cli compile --fqbn arduino:avr:nano --build-path test_results/avr-build firmware/mor_arm",
+    "status": "PASS",
+    "evidence": "test_results/firmware_compile.log",
+    "limitations": "Compiled only; CALIBRATION_VERIFIED=false; no flashing or pulse timing measurement",
+    "followup": ""
+  },
+  {
+    "test": "Budget",
+    "tool": "CSV arithmetic",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "sum quantities x unit prices",
+    "status": "FAIL",
+    "evidence": "bom/bom.csv",
+    "limitations": "INR 7877; partly estimated, not a guaranteed delivered quote",
+    "followup": ""
+  },
+  {
+    "test": "Purchased fit / fastener access",
+    "tool": "Pending",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "Not performed",
+    "status": "NOT RUN",
+    "evidence": "reports/risks.md",
+    "limitations": "Servo ears, shafts, horns and FSR batch dimensions missing",
+    "followup": "Complete before build release"
+  },
+  {
+    "test": "Bracket and complete assembly stress",
+    "tool": "Pending",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "Not performed",
+    "status": "NOT RUN",
+    "evidence": "reports/risks.md",
+    "limitations": "No validated bolted contact model or FDM material data",
+    "followup": "Complete before build release"
+  },
+  {
+    "test": "Physical payload / grasp / thermal / electrical cutoff",
+    "tool": "Pending",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "Not performed",
+    "status": "NOT RUN",
+    "evidence": "reports/risks.md",
+    "limitations": "No physical arm or authorized hardware actuation",
+    "followup": "Complete before build release"
+  },
+  {
+    "test": "MOR-X stability / chassis clearance",
+    "tool": "Pending",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "Not performed",
+    "status": "NOT RUN",
+    "evidence": "reports/risks.md",
+    "limitations": "Actual rover mass, CG, support polygon, CAD and pin map absent",
+    "followup": "Complete before build release"
+  },
+  {
+    "test": "Full-range collision / asymmetric grasp",
+    "tool": "Pending",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "Not performed",
+    "status": "NOT RUN",
+    "evidence": "reports/risks.md",
+    "limitations": "Only selected paths and symmetric jaw motion checked",
+    "followup": "Complete before build release"
+  },
+  {
+    "test": "Manufacturing qualification",
+    "tool": "Pending",
+    "configuration": "Rev A, 95/80/50mm, HOME 0/75/-85/10, 50g screening payload",
+    "method": "Not performed",
+    "status": "NOT RUN",
+    "evidence": "reports/risks.md",
+    "limitations": "No print coupons, tolerances or actual hardware fit confirmed",
+    "followup": "Complete before build release"
+  }
+]

@@ -1,0 +1,47 @@
+<mujoco model="MOR_ARM_RevA_approximate">
+ <compiler angle="degree" autolimits="true"/>
+ <option timestep="0.002" gravity="0 0 -9.80665" integrator="implicitfast"/>
+ <default><joint damping="0.04" armature="0.00002"/><geom friction="0.4 0.01 0.001" rgba="0.1 0.65 0.7 1"/></default>
+ <worldbody><light pos="0 0 1"/>
+  <geom name="floor" type="plane" size="1 1 .01" rgba=".2 .2 .22 1"/>
+  <geom name="mount_envelope" type="box" pos="0 0 .025" size=".048 .048 .025" rgba=".35 .35 .35 1"/>
+  <body name="yaw" pos="0 0 .085"><joint name="yaw" axis="0 0 1" range="-80 80"/>
+   <inertial mass=".12" pos="0 0 0" diaginertia=".00008 .00008 .00008"/>
+   <body name="upper"><joint name="shoulder" axis="0 -1 0" range="5 125"/>
+    <inertial mass="0.06" pos="0.075 0 0" diaginertia=".000006 .00004 .00004"/>
+    <geom name="upper_shape" type="capsule" fromto=".014 0 0 .081 0 0" size=".012" mass="0"/>
+    <body name="elbow_motor" pos=".095 0 0"><inertial mass=".055" pos="0 0 0" diaginertia=".000012 .000012 .000012"/>
+     <body name="forearm"><joint name="elbow" axis="0 -1 0" range="-135 0"/>
+      <inertial mass="0.032" pos="0.06 0 0" diaginertia=".000004 .000018 .000018"/>
+      <geom name="fore_shape" type="capsule" fromto=".012 0 0 .068 0 0" size=".009" mass="0"/>
+      <body name="wrist_motor" pos=".08 0 0"><inertial mass=".014" pos="0 0 0" diaginertia=".000002 .000002 .000002"/>
+       <body name="tool"><joint name="wrist" axis="0 -1 0" range="-85 85"/>
+        <inertial mass="0.038" pos="0.03552631578947369 0 0" diaginertia=".000004 .00001 .00001"/>
+        <geom name="palm" type="box" pos=".015 0 0" size=".01 .022 .004" mass="0"/>
+        <body name="left_jaw" pos=".025 .0155 0"><joint name="grip" type="slide" axis="0 -1 0" range="0 .0125"/>
+         <inertial mass=".001" pos="0 0 0" diaginertia=".0000001 .0000001 .0000001"/>
+         <geom name="left_pad" type="box" pos=".0125 0 0" size=".0125 .003 .006" mass="0"/>
+        </body>
+        <body name="right_jaw" pos=".025 -.0155 0"><joint name="grip_follower" type="slide" axis="0 1 0" range="0 .0125"/>
+         <inertial mass=".001" pos="0 0 0" diaginertia=".0000001 .0000001 .0000001"/>
+         <geom name="right_pad" type="box" pos=".0125 0 0" size=".0125 .003 .006" mass="0"/>
+        </body>
+        <body name="payload" pos=".05 0 0"><inertial mass=".05" pos="0 0 0" diaginertia=".000001 .000001 .000001"/></body>
+        <site name="tcp" pos=".05 0 0" size=".003"/>
+       </body>
+      </body>
+     </body>
+    </body>
+   </body>
+  </body>
+  <body name="test_object" pos=".18 .08 .012"><freejoint/><geom type="box" size=".01 .01 .012" mass=".05" rgba=".9 .5 .1 1"/></body>
+ </worldbody>
+ <equality><joint joint1="grip_follower" joint2="grip" polycoef="0 1 0 0 0"/></equality>
+ <actuator>
+  <position name="yaw_servo" joint="yaw" kp="8" kv=".25" ctrlrange="-1.396264 1.396264" forcerange="-.2765 .2765"/>
+  <position name="shoulder_servo" joint="shoulder" kp="12" kv=".35" ctrlrange="-3.141593 3.141593" forcerange="-.2765 .2765"/>
+  <position name="elbow_servo" joint="elbow" kp="8" kv=".22" ctrlrange="-3.141593 3.141593" forcerange="-.2765 .2765"/>
+  <position name="wrist_servo" joint="wrist" kp="3" kv=".06" ctrlrange="-3.141593 3.141593" forcerange="-.0529 .0529"/>
+  <position name="grip_servo" joint="grip" kp="200" kv="2" ctrlrange="0 .0125" forcerange="-2.4 2.4"/>
+ </actuator>
+</mujoco>

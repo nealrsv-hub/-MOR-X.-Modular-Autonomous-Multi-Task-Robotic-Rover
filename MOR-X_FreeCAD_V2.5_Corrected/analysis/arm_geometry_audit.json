@@ -1,0 +1,208 @@
+{
+  "rev_a_replay": [
+    {
+      "yaw_deg": 50,
+      "mm3": 1.3568685730706502,
+      "local_bounds": [
+        -3.0,
+        -1.7679,
+        -42.46836,
+        -41.0,
+        58.5,
+        60.0
+      ]
+    },
+    {
+      "yaw_deg": 55,
+      "mm3": 12.005362469556784,
+      "local_bounds": [
+        -3.0,
+        1.81086,
+        -43.82888,
+        -41.0,
+        58.5,
+        60.0
+      ]
+    },
+    {
+      "yaw_deg": 60,
+      "mm3": 6.085855088298931,
+      "local_bounds": [
+        0.18653,
+        3.0,
+        -43.30127,
+        -41.0,
+        58.5,
+        60.0
+      ]
+    }
+  ],
+  "rev_a_cheek_solids": [
+    {
+      "bounds": [
+        -36.0,
+        20.0,
+        -25.0,
+        -13.0,
+        58.5,
+        83.58646
+      ],
+      "mm3": 4947.575327708553
+    },
+    {
+      "bounds": [
+        -14.62019,
+        17.94441,
+        -25.0,
+        -21.0,
+        86.41354,
+        103.0
+      ],
+      "mm3": 816.0524024368551
+    }
+  ],
+  "cheek_separation_rev_a_mm": 2.8270736946068666,
+  "rev_b_parts": {
+    "XA_ShoulderCheekL": {
+      "bounds": [
+        -44.0,
+        23.0,
+        -25.0,
+        -13.0,
+        58.5,
+        103.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "mm3": 7149.514529218599
+    },
+    "XA_BasePlate": {
+      "bounds": [
+        -48.0,
+        48.0,
+        -48.0,
+        48.0,
+        0.0,
+        5.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "mm3": 45357.83686073156
+    },
+    "XA_YawStop1": {
+      "bounds": [
+        -12.0,
+        12.0,
+        35.0,
+        47.0,
+        5.0,
+        57.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "mm3": 4816.131642336698
+    },
+    "XA_YawStopM1": {
+      "bounds": [
+        -12.0,
+        12.0,
+        -47.0,
+        -35.0,
+        5.0,
+        57.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "mm3": 4816.131642336697
+    }
+  },
+  "original_cheek_material_lost_mm3": 0.0,
+  "ear_slot_pin_gauge_intersection_mm3": {
+    "-38": 0.0,
+    "-35": 0.0,
+    "-32": 0.0,
+    "11": 0.0,
+    "14": 0.0,
+    "17": 0.0
+  },
+  "base_stop_bolt_gauge_intersection_mm3": {
+    "-8,-41": 0.0,
+    "-8,41": 0.0,
+    "8,-41": 0.0,
+    "8,41": 0.0
+  },
+  "stop_comparison": {
+    "height_trim_only": [
+      {
+        "pair": [
+          "XA_YawStop1",
+          "XA_ShoulderCheekL"
+        ],
+        "minimum_mm": 25.681236181204767,
+        "at_deg": -80
+      },
+      {
+        "pair": [
+          "XA_YawStop1",
+          "XA_YawTurntable"
+        ],
+        "minimum_mm": 1.1651520253075236,
+        "at_deg": 80
+      },
+      {
+        "pair": [
+          "XA_YawStopM1",
+          "XA_ShoulderCheekL"
+        ],
+        "minimum_mm": 1.5,
+        "at_deg": 49
+      },
+      {
+        "pair": [
+          "XA_YawStopM1",
+          "XA_YawTurntable"
+        ],
+        "minimum_mm": 1.1651520253075236,
+        "at_deg": -80
+      }
+    ],
+    "anchored_low_head": [
+      {
+        "pair": [
+          "XA_YawStop1",
+          "XA_ShoulderCheekL"
+        ],
+        "minimum_mm": 23.8489532782362,
+        "at_deg": -80
+      },
+      {
+        "pair": [
+          "XA_YawStop1",
+          "XA_YawTurntable"
+        ],
+        "minimum_mm": 1.483907724146697,
+        "at_deg": 80
+      },
+      {
+        "pair": [
+          "XA_YawStopM1",
+          "XA_ShoulderCheekL"
+        ],
+        "minimum_mm": 1.5,
+        "at_deg": 48
+      },
+      {
+        "pair": [
+          "XA_YawStopM1",
+          "XA_YawTurntable"
+        ],
+        "minimum_mm": 1.483907724146697,
+        "at_deg": -80
+      }
+    ]
+  },
+  "intentional_yaw_stop_0_05mm3_contact_deg": {
+    "XA_YawStop1": 82.3,
+    "XA_YawStopM1": -82.3
+  }
+}

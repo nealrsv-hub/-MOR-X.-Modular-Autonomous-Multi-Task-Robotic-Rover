@@ -1,0 +1,25 @@
+{
+  "tool": "MuJoCo 4.0.1",
+  "simulated_seconds": 20.379999999999583,
+  "static_inverse_Nm": [
+    0.0,
+    0.36073762025,
+    0.13866603099999997,
+    0.038245934999999995
+  ],
+  "analytical_pitch_Nm": [
+    0.36073762024999995,
+    0.138666031,
+    0.038245935
+  ],
+  "max_static_difference_Nm": 5.551115123125783e-17,
+  "statics_status": "PASS",
+  "finite_dynamics_status": "PASS",
+  "max_tracking_error_deg": 1.4033045722540116,
+  "saturated_sample_count": 0,
+  "max_contact_count_including_object_floor": 4,
+  "tracking_threshold_deg": 8,
+  "tracking_status": "PASS",
+  "pick_place_status": "NOT_RUN physical grasp; scripted arm/gripper cycle only, payload attached as point mass",
+  "limitations": "Simplified collision capsules, explicit mass allocations, equal jaw constraint ignores series spring adaptation. No servo gearbox/backlash/thermal/electrical model. Fixed base is not rover stability validation."
+}

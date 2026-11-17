@@ -1,0 +1,7 @@
+{
+  "tool": "FreeCAD BRep Boolean common, HOME pose",
+  "raw_intersections": [],
+  "status": "PASS",
+  "criterion": "No unexplained positive solid overlap >0.05 mm3",
+  "limitations": "Includes purchased envelope simplifications and tendon reference overlap; all contacts listed for manual disposition, none silently ignored. Not a swept collision certification."
+}

@@ -1,0 +1,23 @@
+{
+  "method": "81-point exhaustive constrained search; analytical rail surrogate, not topology optimization",
+  "baseline": {
+    "upper_kg": 0.04413,
+    "fore_kg": 0.034319999999999996,
+    "shoulder_Nm": 0.3525917264274999
+  },
+  "selected": {
+    "thickness_mm": 4.0,
+    "height_mm": 18.0,
+    "web_mm": 4.0,
+    "upper_kg": 0.0317856,
+    "fore_kg": 0.024566400000000002,
+    "mass_kg": 0.056352,
+    "shoulder_Nm": 0.32868666373480004,
+    "stress_with_Kt3_MPa": 3.5814058041467765,
+    "deflection_mm": 0.1812390979777673,
+    "feasible": true
+  },
+  "mass_reduction_pct": 28.16826003824091,
+  "shoulder_reduction_pct": 6.7798138472813125,
+  "limitations": "No fastener, servo-fit, fatigue or spring optimization. CAD windows rounded; use CAD mass and FEA before release."
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960">
+<rect width="1400" height="960" fill="#f6f8fb"/>
+<style>text{font-family:Arial,sans-serif;fill:#152536;font-size:18px} .title{font-size:30px;font-weight:bold}.small{font-size:15px}.box{fill:white;stroke:#415c70;stroke-width:2}.power{fill:none;stroke:#bb3737;stroke-width:4}.logic{fill:none;stroke:#288665;stroke-width:3}.sig{fill:none;stroke:#2876b8;stroke-width:2}.gnd{fill:none;stroke:#343e4b;stroke-width:4}</style>
+<text x="45" y="55" class="title">MOR-ARM / ELECTRICAL ARCHITECTURE / REV A</text>
+<text x="45" y="88">Prototype wiring plan • 5 V positional servos • separate logic supply • 2S compatibility requires exact UBEC variant</text>
+<rect class="box" x="45" y="155" width="180" height="105" rx="8"/><text x="65" y="190">2S battery</text><text x="65" y="220">6.4–8.4 V planned</text><text x="65" y="246" class="small">BMS / rating unverified</text>
+<rect class="box" x="275" y="155" width="150" height="105" rx="8"/><text x="292" y="190">F1: 10 A fuse</text><text x="292" y="221" class="small">near battery +</text><text x="292" y="244" class="small">trip curve to verify</text>
+<rect class="box" x="475" y="155" width="200" height="105" rx="8"/><text x="490" y="190">S1 actuator cutoff</text><text x="490" y="221" class="small">≥15 A DC / ≥12 V</text><text x="490" y="244" class="small">separate NC auxiliary</text>
+<rect class="box" x="725" y="155" width="235" height="105" rx="8"/><text x="741" y="190">Original 2–6S UBEC</text><text x="741" y="220">5 V output / ≥10 A</text><text x="741" y="245" class="small">verify output before motors</text>
+<path class="power" d="M225 205H275 M425 205H475 M675 205H725 M960 205H1050V545"/>
+<text x="1058" y="150" fill="#bb3737">+5 V SERVO BUS</text>
+<rect class="box" x="1120" y="180" width="230" height="365" rx="8"/>
+<text x="1140" y="217">J2 yaw / MG996R</text><text x="1140" y="276">J3 shoulder / MG996R</text><text x="1140" y="335">J4 elbow / MG996R</text><text x="1140" y="394">J5 wrist / MG90S</text><text x="1140" y="453">J6 gripper / MG90S</text><text x="1140" y="502" class="small">Each: +5 V, GND, signal</text><text x="1140" y="526" class="small">5 positional servos only</text>
+<path class="power" d="M1050 205H1120 M1050 264H1120 M1050 323H1120 M1050 382H1120 M1050 441H1120"/>
+<rect class="box" x="45" y="385" width="245" height="110" rx="8"/><text x="62" y="420">F2: 0.5 A logic fuse</text><text x="62" y="451">Separate 5 V buck</text><text x="62" y="478" class="small">≥0.5 A • validate regulation</text>
+<path class="power" d="M115 260V385"/>
+<rect class="box" x="370" y="355" width="355" height="260" rx="8"/>
+<text x="390" y="389" font-weight="bold">Nano-compatible / ATmega328P</text>
+<text x="390" y="422">5V pin: regulated logic power</text><text x="390" y="455">D3 / D5 / D6 / D9 / D10</text><text x="390" y="482" class="small">yaw / shoulder / elbow / wrist / grip</text>
+<text x="390" y="515">D2: INPUT_PULLUP, cutoff NC → GND</text><text x="390" y="548">A0: FSR contact input</text><text x="390" y="581">D0 RX / D1 TX: UART, 115200 8N1</text>
+<path class="logic" d="M290 430H370"/><text x="300" y="416" class="small">+5 V</text>
+<path class="sig" d="M725 455H1000V565H1235V545"/><text x="760" y="445" class="small">5 signals, each series 1kΩ</text>
+<path class="sig" stroke-dasharray="7 5" d="M575 260V320H340V510H370"/><text x="580" y="300" class="small">Auxiliary only; S1 main poles cut power independently</text>
+<rect class="box" x="775" y="620" width="250" height="110" rx="8"/><text x="792" y="651">FSR: logic +5V → A0</text><text x="792" y="679">10kΩ: A0 → GND</text><text x="792" y="707">100nF: A0 → GND</text><path class="sig" d="M725 548H755V668H775"/>
+<rect class="box" x="45" y="620" width="245" height="110" rx="8"/><text x="62" y="653">MOR-X Uno host</text><text x="62" y="681">TX → RX; RX ← TX</text><text x="62" y="708" class="small">1kΩ series / shared GND</text><path class="sig" d="M290 673H330V580H370"/>
+<rect class="box" x="1080" y="620" width="270" height="110" rx="8"/><text x="1098" y="651">C1: 2200µF / 10V low ESR</text><text x="1098" y="679">C2: 100nF across servo bus</text><text x="1098" y="707" class="small">Check capacitor polarity</text><path class="power" d="M1050 545V650H1080"/>
+<path class="gnd" d="M45 790H1350 M135 260V290H30V790 M550 615V790 M900 730V790 M1215 730V790 M167 730V790 M1350 545V790"/>
+<text x="480" y="818">COMMON STAR GROUND: battery −, UBEC −, logic −, Nano, Uno, all servos</text>
+<text x="45" y="865">Red = power; green = logic supply; blue = signal; dark = shared ground. Routing is schematic, not a PCB/netlist layout.</text>
+<text x="45" y="895">Never power servos through Nano/Uno or breadboard. Use rated terminals and short 18AWG main feed; qualify branch wiring.</text>
+<text x="45" y="925">Select one UART host. Prevent USB backfeed. Firmware lock, physical cutoff, measured supply and supported-arm tests are required.</text>
+</svg>

@@ -1,0 +1,18 @@
+component,field,value_mm,status
+MG996R,body_x,40.7,manufacturer nominal
+MG996R,body_width,19.7,manufacturer nominal
+MG996R,body_height,42.9,manufacturer nominal
+MG996R,shaft_offset_from_end,10,UNVERIFIED placeholder
+MG996R,ear_hole_spacing,49,UNVERIFIED placeholder
+MG996R,horn_holes,,MEASURE
+MG90S,body_x,22.8,UNVERIFIED variant dependent
+MG90S,body_width,12.2,UNVERIFIED variant dependent
+MG90S,body_height,28.5,UNVERIFIED variant dependent
+MG90S,ear_hole_spacing,28,UNVERIFIED placeholder
+MG90S,shaft_offset,,MEASURE
+FSR,active_area_diameter,5,design provision not selected SKU
+FSR,body_and_tail,,MEASURE
+625_bearing,nominal_ID_OD_width,5x16x5,verify purchased item and tolerance
+MOR-X,mount_pitch,60x60,PROVISIONAL design envelope
+MOR-X,chassis_dimensions,,MISSING
+MOR-X,mass_CG_support_polygon,,MISSING

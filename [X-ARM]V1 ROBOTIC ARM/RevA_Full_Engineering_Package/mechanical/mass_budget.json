@@ -1,0 +1,55 @@
+{
+  "groups": [
+    {
+      "group": "upper",
+      "allocation_g": 60,
+      "known_prints_plus_grip_motor_g": 40.91212664899877,
+      "remaining_for_hardware_wires_pads_g": 19.087873351001228,
+      "COM_along_link_mm": 75.0,
+      "parts": [
+        "UpperRailL",
+        "UpperRailR",
+        "UpperSpacer9",
+        "UpperSpacer69",
+        "ElbowMountL",
+        "ElbowMountR",
+        "CounterbalanceMovingTab",
+        "CableClip0"
+      ]
+    },
+    {
+      "group": "forearm",
+      "allocation_g": 32,
+      "known_prints_plus_grip_motor_g": 23.362183444702243,
+      "remaining_for_hardware_wires_pads_g": 8.637816555297757,
+      "COM_along_link_mm": 60.0,
+      "parts": [
+        "ForearmRailL",
+        "ForearmRailR",
+        "ForeSpacer9",
+        "ForeSpacer54",
+        "WristMountL",
+        "WristMountR",
+        "CableClip1"
+      ]
+    },
+    {
+      "group": "tool",
+      "allocation_g": 40,
+      "known_prints_plus_grip_motor_g": 28.460299995457696,
+      "remaining_for_hardware_wires_pads_g": 11.539700004542304,
+      "COM_along_link_mm": 35.0,
+      "parts": [
+        "WristOutputYoke",
+        "QuickChangeGripperPalm",
+        "TendonSpool",
+        "JawCarriageL",
+        "JawRetainerL",
+        "JawCarriageR",
+        "JawRetainerR"
+      ]
+    }
+  ],
+  "status": "PROVISIONAL; weigh assemblies and locate COM before operation",
+  "printed_total_g": 264.2013317893028
+}

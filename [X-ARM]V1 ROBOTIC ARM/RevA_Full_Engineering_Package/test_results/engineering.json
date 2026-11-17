@@ -1,0 +1,47 @@
+{
+  "assumptions": "horizontal extension; lumped allocations include wiring/hardware; 1.3 dynamic multiplier is screening, not inverse dynamics; 30% stall is unverified design screen",
+  "reach_mm": 225.0,
+  "static_Nm": [
+    0.36073762024999995,
+    0.138666031,
+    0.038245935
+  ],
+  "screen_dynamic_Nm": [
+    0.4689589063249999,
+    0.1802658403,
+    0.049719715500000004
+  ],
+  "provisional_continuous_Nm": [
+    0.27654753,
+    0.27654753,
+    0.05295591
+  ],
+  "screen_pass": [
+    false,
+    true,
+    true
+  ],
+  "spring_at_horizontal_Nm": 0.06367353128455107,
+  "spring_credit_in_rating": false,
+  "upper_full_section_I_mm4": 3888.0,
+  "upper_nominal_stress_MPa": 1.0855530239004627,
+  "upper_point_load_deflection_mm": 0.12784762491506987,
+  "stress_with_Kt_3_MPa": 3.256659071701388,
+  "nominal_SF_with_Kt3": 2.456505217115199,
+  "bearing_moment_couple_N_at_40mm": 11.723972658124998,
+  "grip_normal_each_N": 1.2,
+  "grip_friction_payload_kg": 0.09789275644588111,
+  "grip_margin_50g": 1.957855128917622,
+  "grip_servo_torque_Nm": 0.041,
+  "jaw_nominal_opening_mm": 25.0,
+  "jaw_takeup_each_at_70deg_mm": 12.522737383059313,
+  "worst_supply_current_A_assumed": 9.1,
+  "normal_current_A_unverified": 3.0,
+  "supply_W_at_5V_peak": 45.5,
+  "battery_A_at_6v4_85pct": 8.363970588235293,
+  "UBEC_loss_W_at_15W_85pct": 2.647058823529412,
+  "rover_stability": "NOT_RUN: missing actual mass, CG, support polygon, mounting location",
+  "min_rover_mass_kg_example_only_100mm_edge": 0.5517749999999999,
+  "thermal": "NOT_RUN: no winding resistance/thermal model or measurements; qualify 5s hold/20s rest initially",
+  "hardware_payload_validated": false
+}

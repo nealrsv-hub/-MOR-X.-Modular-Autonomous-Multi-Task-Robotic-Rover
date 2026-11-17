@@ -1,0 +1,53 @@
+id,item,qty,unit,dimensions_or_variant,use,unit_price_inr,subtotal_inr,source,price_verification,already_owned
+MX01,2020 aluminium extrusion,2,bar,1000 mm × 20 × 20,Frame; cut schedule in separate CSV,,,User brief,Purchased price unrecorded,Yes per brief
+MX02,96 mm mecanum kit with 4 mm hex couplers,1,kit,96 × 45 mm; MOT7013-4mm; 2 + 2 hands,Four ground wheels,2349.00,2349.00,https://thinkrobotics.com/products/15kg-load-96mm-omni-mecanum-wheel-with-hex-couplers-l-r-pair,Supplier 4 mm variant listing checked 2026-11-17,Unconfirmed
+MX03,25GA-370 encoder motor,4,each,12 V / 60 rpm / nominal 4 mm D shaft; exact suffix TBD,Independent wheel actuation,,,User brief / purchased part record required,Exact variant and quote unverified,Unconfirmed
+MX04,Spare motor shaft bearing support,0,each,Selection pending permissible radial loading,Optional only if motor radial rating requires it,,,Concept decision,Not selected,Unconfirmed
+MX05,7Semi Vikram-453R6D MD-10116,2,each,43 × 35 × 14.35 mm catalog; authentic 3D model,Four motor channels,566.40,1132.80,https://7semi.com/7semi-vikram-453r6d-45v-3-6a-drv8871-dual-channel-motor-driver-2-channel/?setCurrencyId=1,Supplier page checked 2026-11-17; brief budget ₹469 each / ₹938,Unconfirmed
+MX06,2020 corner bracket,8,each,20 × 20 × 16 mm concept envelope,Frame joints,,,20-series bracket to be selected,Quote needed,Unconfirmed
+MX07,Aluminium battery skid blank,1,each,120 × 184 × 2 mm,Removable lower deck,,,MX24-101,Material and fabrication quote needed,Unconfirmed
+MX08,Aluminium skid tie blank,2,each,32 × 170 × 3 mm,Battery skid attachment,,,MX24-102,Material and fabrication quote needed,Unconfirmed
+MX09,Aluminium electronics deck blank,1,each,107 × 276 × 2 mm,Raised electronics mounting deck,,,MX24-103,Material and fabrication quote needed,Unconfirmed
+MX10,Aluminium motor bracket,4,each,40 × 37 × 14 mm formed envelope; 3 mm thick,Mount motor to underside T-slot,,,MX24-104,Confirm hole and bend dimensions before quote,Unconfirmed
+MX11,X-ARM aluminium bridge blank,1,each,111 × 278 × 5 mm,Arm and stabilizer load path,,,MX24-105,Material and fabrication quote needed,Unconfirmed
+MX12,Front stabilizer support plate,2,each,32 × 22 × 4 mm,Connect screw feet to bridge,,,MX24-106,Material and fabrication quote needed,Unconfirmed
+MX13,Threaded stabilizer spindle and lock,2,set,M8 / 104 mm modeled spindle,Optional static front support,,,Local hardware pending retention selection,Quote needed,Unconfirmed
+MX14,Stabilizer pad,2,each,20 × 5 mm envelope,Floor interface,,,Local hardware pending supplier model,Quote needed,Unconfirmed
+MX15,Cutoff plate,1,each,50 × 24 × 2 mm / provisional Ø16,Actuator cutoff interface,,,MX24-107,Material and fabrication quote needed,Unconfirmed
+MX16,DC actuator cutoff,1,each,Current and contact category pending load test,Physical actuator isolation,,,Switch to be selected,Quote needed,Unconfirmed
+MX17,M5 T-nut and screw,44,set,M5 lengths vary by connection; 2 shared bridge/foot fasteners,Frame/decks/drives/bridge/cradle,,,Provisional engineering count,Quote needed,Unconfirmed
+MX18,M5 skid spacer and through-bolt set,4,set,Spacer Ø9.8 × 2 mm,Skid tie to deck and crossmember; T-nut counted above,,,CAD and local hardware,Quote needed,Unconfirmed
+MX19,Electronics deck standoff,4,each,Ø12 × 17 mm / M5 clearance,Raised deck and battery clearance,,,CAD and local hardware,Quote needed,Unconfirmed
+MX20,Arm bridge/base hardware,4,set,M4 clearance 4.4 mm / 60 mm square,Secure original X-ARM base,,,Original X-ARM and bridge CAD,Quote needed,Unconfirmed
+MX21,PCB standoff and bolt set,8,set,M3 / target 5.691 mm standoff stack,Locate both supplier PCBs,,,7Semi MD-10116 STEP,Quote needed,Unconfirmed
+MX22,Storage tray standoffs,4,each,Ø13 × 13 mm / M5 clearance,Rear tray lift-off interface,,,Native CAD,Quote needed,Unconfirmed
+MX23,ESP32 controller,1,each,38-pin; 56 × 30 × 12 mm allocation,Rover main controller,,,Supplier variant needed,Quote needed,Unconfirmed
+MX24,Arduino Uno R3,0,each,Optional,Architecture uses ESP32 as rover controller,,,User brief / CAD scope,Not selected,Unconfirmed
+MX25,MPU6050,3,each,22 × 17 × 5 mm rover allocation; hand variant TBD,Rover IMU and two hand IMUs,,,Supplier variants needed,Quote needed,Unconfirmed
+MX26,LM2596 buck module,1,each,44 × 22 × 14 mm allocation,Logic supply allocation; independent arm supply TBD,,,Supplier variant needed,Quote needed,Unconfirmed
+MX27,Arm servo regulator,1,each,Exact BEC output/current/physical envelope TBD,Separate regulated actuator supply interface,,,Existing X-ARM architecture,TBD; no dedicated regulator CAD formed,Unconfirmed
+MX28,Battery monitoring module,1,each,26 × 20 × 8 mm allocation,Voltage/status monitoring,,,Supplier variant needed,Quote needed,Unconfirmed
+MX29,Fuses / distribution parts,1,set,29 × 20 × 15 mm allocation,Protected power branches,,,Supplier variant and fuse ratings needed,Quote needed,Unconfirmed
+MX30,3S LiPo,1,each,11.1 V nominal/2200 mAh; 105 × 35 × 26 mm allocation,Low battery tray,,,User brief; exact pack data needed,Quote needed,Unconfirmed
+MX31,Mated XT60 and wiring,1,set,XT60 21 × 17 × 9 mm allocation; wire gauge TBD,Power and harness interface,,,Supplier variant needed,Quote needed,Unconfirmed
+MX32,LiPo restraint straps,2,each,13 mm nominal strap width,Pack retention,,,Local hardware pending strain relief,Quote needed,Unconfirmed
+MX33,Electronics guard,1,each,PETG / 102 × 222 × 30 mm,Side protection,,,MX24-108,Print quote needed,Unconfirmed
+MX34,Electronics cover,1,each,PETG / 104 × 224 × 3 mm,Removable ventilated lid,,,MX24-109,Print quote needed,Unconfirmed
+MX35,Low battery tray,1,each,PETG / 110 × 52 × 13 mm,Removable pack location,,,MX24-110,Print quote needed,Unconfirmed
+MX36,Rear removable storage cradle,1,each,PETG / 119 × 176 × 13 mm; drone interface TBD,Rear FPV storage,,,MX24-111,Print quote needed,Unconfirmed
+MX37,Cradle straps,2,each,≤18 mm design slots; lengths and restraint strength TBD,Stored drone retention,,,Local hardware pending fit,Quote needed,Unconfirmed
+MX38,Professor-provided FPV drone,1,each,MEASUREMENT_REQUIRED,Existing unit carried in rear,,,User brief,No purchase in this project,Yes per brief
+MX39,X-ARM Rev B,1,assembly,96 × 96 × 5 mm base / 60 mm provisional pitch,Revised cheek base and two stops on authentic local frames,,,freecad/x-arm/X-ARM_RevB.FCStd,Revised geometry and build quote pending,CAD only confirmed
+MX40,ESP32-C3 Super Mini,2,each,22 × 18 × 3 mm provisional allocation,Wearable controllers,,,Supplier variant needed,Quote needed,Unconfirmed
+MX41,PS2 thumb joystick,2,each,24 × 24 × 10 mm body allocation,Wearable inputs,,,Supplier variant needed,Quote needed,Unconfirmed
+MX42,Single-cell wearable LiPo,2,each,3.7 V / 500 mAh / 23 × 27 × 6 mm allocation,Wearable power,,,Supplier variant needed,Quote needed,Unconfirmed
+MX43,Charge and protect module,2,each,15.5 × 9 × 4 mm allocation,Wearable charging and protection,,,Supplier variant needed,Quote needed,Unconfirmed
+MX44,Switch and buttons,2,kit,One switch + two buttons per controller,Wearable controls,,,Supplier variants needed,Quote needed,Unconfirmed
+MX45,Wearable enclosure sections,4,each,Left and right pod bases and mirrored lids,Hand-worn prototype shells,,,MX24-112 to MX24-115,Print quote needed,Unconfirmed
+MX46,Soft wearable strap,2,each,Length from user fit; guides provide nominal 38 mm open length,Wearable mounting,,,Fit measurement needed,Quote needed,Unconfirmed
+MX47,Left shoulder cheek Rev B,1,each,67 × 12 × 44.5 mm PETG; 4 mm panel,X-ARM connected left cheek,,,MX24-116,Print quote pending,No
+MX48,Arm base Rev B,1,each,96 × 96 × 5 mm / four Ø3.3 mm plus underside Ø6.4 countersinks,Seat two anchored yaw stops,,,MX24-117,Print and drilling quote pending,No
+MX49,Anchored low-head yaw stop Rev B,2,each,24 × 12 × 52 mm aluminium; two M3×0.5 blind taps,Fixed mechanical yaw limit,,,MX24-118 and MX24-119,Machine quote pending,No
+MX50,Flush base screw,4,each,M3×0.5 axial length per 5 mm effective tap engagement,Fasten yaw stops from underside without bridge intrusion,,,MX24-117 and MX24-118,Final screw geometry and quote pending,Unconfirmed
+MX51,Raised-pin counterbalance kit,0,study,0.35 N/mm and 28 mm nominal eye spacing; bracket and guard TBD,Analytical candidate outside current assembly,,,analysis/shoulder_torque.md,No selected hardware or quote,No
+SUMMARY,Known quoted subtotal only,,,,Excludes all items without prices and all shipping,,3481.80,Supplier pages above,Inherited 2026-11-17 price snapshot,

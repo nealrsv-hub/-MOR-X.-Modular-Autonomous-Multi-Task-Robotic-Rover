@@ -1,0 +1,161 @@
+{
+  "status": "FAIL",
+  "method": "6 BRep closure samples HOME; 0.05mm3 overlap threshold",
+  "samples": [
+    {
+      "stroke_each_mm": 0,
+      "pad_gap_mm": 25,
+      "intersections": []
+    },
+    {
+      "stroke_each_mm": 2.5,
+      "pad_gap_mm": 20.0,
+      "intersections": []
+    },
+    {
+      "stroke_each_mm": 5,
+      "pad_gap_mm": 15,
+      "intersections": [
+        [
+          "WristOutputYoke",
+          "CompliantPadL",
+          30.0
+        ],
+        [
+          "WristOutputYoke",
+          "CompliantPadR",
+          30.0
+        ]
+      ]
+    },
+    {
+      "stroke_each_mm": 7.5,
+      "pad_gap_mm": 10.0,
+      "intersections": [
+        [
+          "WristOutputYoke",
+          "JawCarriageL",
+          158.856
+        ],
+        [
+          "WristOutputYoke",
+          "CompliantPadL",
+          68.0
+        ],
+        [
+          "WristOutputYoke",
+          "JawCarriageR",
+          158.856
+        ],
+        [
+          "WristOutputYoke",
+          "CompliantPadR",
+          68.0
+        ],
+        [
+          "GripperServo",
+          "CompliantPadL",
+          1.98
+        ],
+        [
+          "GripperServo",
+          "CompliantPadR",
+          1.98
+        ]
+      ]
+    },
+    {
+      "stroke_each_mm": 10,
+      "pad_gap_mm": 5,
+      "intersections": [
+        [
+          "WristOutputYoke",
+          "JawCarriageL",
+          225.666
+        ],
+        [
+          "WristOutputYoke",
+          "CompliantPadL",
+          98.0
+        ],
+        [
+          "WristOutputYoke",
+          "JawCarriageR",
+          225.666
+        ],
+        [
+          "WristOutputYoke",
+          "CompliantPadR",
+          98.0
+        ],
+        [
+          "GripperServo",
+          "JawCarriageL",
+          13.86
+        ],
+        [
+          "GripperServo",
+          "CompliantPadL",
+          6.48
+        ],
+        [
+          "GripperServo",
+          "JawCarriageR",
+          13.86
+        ],
+        [
+          "GripperServo",
+          "CompliantPadR",
+          6.48
+        ]
+      ]
+    },
+    {
+      "stroke_each_mm": 12.5,
+      "pad_gap_mm": 0.0,
+      "intersections": [
+        [
+          "WristOutputYoke",
+          "JawCarriageL",
+          275.525
+        ],
+        [
+          "WristOutputYoke",
+          "CompliantPadL",
+          78.0
+        ],
+        [
+          "WristOutputYoke",
+          "JawCarriageR",
+          275.525
+        ],
+        [
+          "WristOutputYoke",
+          "CompliantPadR",
+          78.0
+        ],
+        [
+          "GripperServo",
+          "JawCarriageL",
+          30.36
+        ],
+        [
+          "GripperServo",
+          "CompliantPadL",
+          10.98
+        ],
+        [
+          "GripperServo",
+          "JawCarriageR",
+          30.36
+        ],
+        [
+          "GripperServo",
+          "CompliantPadR",
+          10.98
+        ]
+      ]
+    }
+  ],
+  "limitations": "Ideal straight jaw translation only; no spring, tendon deformation, screws, object contact or asymmetric motion."
+}

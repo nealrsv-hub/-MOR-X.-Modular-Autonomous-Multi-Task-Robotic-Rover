@@ -1,0 +1,5 @@
+{
+  "status": "OFFLINE EXAMPLE, requires site collision verification and taught poses",
+  "sequence": ["HOME", "GRIP_OPEN", "MOVE_TO 125 0 185 0 2500", "PICK", "HOME", "MOVE_JOINT 0 30 2500", "PLACE", "STOW"],
+  "semantics": "Wait for moving=0 after each command; abort on any ERR or fault. PICK closes at current pose; PLACE opens. No autonomous descent is implied."
+}

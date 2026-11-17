@@ -1,0 +1,32 @@
+{
+  "tool": "Gmsh/meshio/CalculiX 2.21",
+  "component": "forearm",
+  "results": [
+    {
+      "mesh_max_mm": 3.0,
+      "nodes": 7399,
+      "elements_C3D10": 3631,
+      "force_N_per_rail": -1.1266615018750001,
+      "mean_tip_z_mm": -0.21339747904893175,
+      "peak_von_mises_MPa": 2.181021411215935,
+      "allowable_MPa": 8.0,
+      "stress_screen": "PASS",
+      "solver_returncode": 0
+    },
+    {
+      "mesh_max_mm": 2.0,
+      "nodes": 13596,
+      "elements_C3D10": 7029,
+      "force_N_per_rail": -1.1266615018750001,
+      "mean_tip_z_mm": -0.2103542156360424,
+      "peak_von_mises_MPa": 2.093055738135169,
+      "allowable_MPa": 8.0,
+      "stress_screen": "PASS",
+      "solver_returncode": 0
+    }
+  ],
+  "displacement_mesh_change_fraction": 0.014261009204291186,
+  "convergence_status": "PASS",
+  "criterion": "<10% average tip displacement change; peak stress not proven converged",
+  "limitations": "One actual forearm rail only. Isotropic E=1400MPa nu=.38 uncalibrated; fixed end-zone suppresses joint compliance. Concentrated distributed-node tip equivalent moment; no orthotropy, fatigue, creep, servo horn, bolt or assembly contacts."
+}

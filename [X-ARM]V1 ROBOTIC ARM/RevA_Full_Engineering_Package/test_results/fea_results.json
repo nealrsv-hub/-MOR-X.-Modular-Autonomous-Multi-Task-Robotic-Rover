@@ -1,0 +1,31 @@
+{
+  "tool": "Gmsh/meshio/CalculiX 2.21",
+  "results": [
+    {
+      "mesh_max_mm": 3.0,
+      "nodes": 11560,
+      "elements_C3D10": 5939,
+      "force_N_per_rail": -2.4682047701315786,
+      "mean_tip_z_mm": -0.4557194371428572,
+      "peak_von_mises_MPa": 2.585602697694662,
+      "allowable_MPa": 8.0,
+      "stress_screen": "PASS",
+      "solver_returncode": 0
+    },
+    {
+      "mesh_max_mm": 2.0,
+      "nodes": 18600,
+      "elements_C3D10": 9909,
+      "force_N_per_rail": -2.4682047701315786,
+      "mean_tip_z_mm": -0.4564451680585043,
+      "peak_von_mises_MPa": 2.639307972368898,
+      "allowable_MPa": 8.0,
+      "stress_screen": "PASS",
+      "solver_returncode": 0
+    }
+  ],
+  "displacement_mesh_change_fraction": 0.00159249497936087,
+  "convergence_status": "PASS",
+  "criterion": "<10% average tip displacement change; peak stress not proven converged",
+  "limitations": "One actual upper rail only. Isotropic E=1400MPa nu=.38 uncalibrated; fixed end-zone suppresses joint compliance. Concentrated distributed-node tip equivalent moment; no orthotropy, fatigue, creep, servo horn, bolt or assembly contacts."
+}

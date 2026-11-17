@@ -1,0 +1,51 @@
+{
+  "units": "mm, degree, kg, N, A, V, INR",
+  "axes": "+X forward, +Y rover left, +Z up, Z=0 nominal floor",
+  "specified": {
+    "frame_target_xy": [360, 280], "rail_section": 20, "stock_lengths": [1000, 1000], "deck_thickness": 2,
+    "driver_model": "7Semi Vikram-453R6D / MD-10116", "motor_variant": "25GA-370 encoder 12 V nominal 60 RPM, purchased suffix unknown",
+    "battery": "3S 11.1 V 2200 mAh", "coupler_nominal_shaft": 4
+  },
+  "source_verified": {
+    "wheel_diameter": 96, "wheel_width": 45, "wheel_rollers": 9, "wheel_hub_bore_advertised": 6.5,
+    "driver_catalog_xyz": [43, 35, 14.35], "driver_step_xyz": [43, 35, 13.741],
+    "driver_supply_v": [6.5, 45], "driver_board_catalog_continuous_a_per_channel_up_to": 2, "driver_peak_a": 3.6,
+    "arm_cad_base_xyz": [96, 96, 5], "arm_cad_mount_pitch_xy": [60, 60], "arm_cad_base_hole_diameter": 4.4,
+    "note": "Supplier dimensions and original CAD references were checked digitally. No physical item was measured."
+  },
+  "design": {
+    "frame_xy": [360, 280], "rail_bottom_z": 66, "crossmember_x": [-155, -65, 65, 155],
+    "wheel_station_x": 127, "wheel_inner_gap": 9,
+    "motor_face_offset_from_outer_rail": 3, "motor_plate_t": 3,
+    "deck_t": 2, "electronics_deck_standoff": 17, "arm_mount_xy": [108, 0], "arm_bridge_x": [53, 164], "arm_bridge_t": 5,
+    "battery_xyz": [105, 35, 26], "drone_storage_reservation_xyz": [104, 160, 55],
+    "hand_pod_xy": [72, 53], "hand_pod_lid_z": 17,
+    "minimum_service_loop_r_assumed": 15, "minimum_ground_clearance_target": 25,
+    "extrusion_saw_kerf": 3, "extrusion_allowance_per_bar": 5
+  },
+  "assumptions": {
+    "rail_profile": "5.8 mm nominal slot, approximate undercut and 4.4 mm center void; source profile item number unknown",
+    "motor_body_d": 25, "motor_body_length": 60, "encoder_added_length": 8,
+    "motor_shaft_projection": 10, "motor_shaft_flat_from_center": 1.5,
+    "motor_nose_d": 8, "motor_nominal_front_hole_pitch": 17, "motor_hole_d": 3.3,
+    "coupler_hex_af": 6, "coupler_seat_depth": 6, "coupler_collar_od": 12,
+    "driver_mass_kg_each": 0.016, "wheel_mass_kg_each": 0.180, "motor_mass_kg_each": 0.100,
+    "battery_mass_kg": 0.185, "arm_bench_payload_kg": 0.050,
+    "electronics_xyz_mm": {"ESP32": [56, 30, 12], "IMU": [22, 17, 5], "Buck": [44, 22, 14], "Monitor": [26, 20, 8], "Fuse": [29, 20, 15], "XT60": [21, 17, 9]},
+    "rolling_resistance": 0.04, "acceleration_m_s2": 0.3, "grade_deg": 5, "mecanum_force_factor": 0.70710678, "traction_efficiency": 0.70,
+    "aluminium_price_inr_per_kg_scenario": 550, "petg_price_inr_per_kg_scenario": 1000,
+    "pricing_quoted_inr": {"wheels_set": 2349, "driver_each": 469}
+  },
+  "provenance": {
+    "arm_original": "MOR-X/[X-ARM]V1 ROBOTIC ARM/cad/L1ARM.V1.FCStd",
+    "arm_original_sha256": "64f6ba7ed06b5091da9f7335c638d1e900b98f8e4eac4e77001b4f16ee837e50",
+    "arm_original_pose": [0, 75, -85, 10, 0], "arm_stow": [0, 110, -130, 20, 0],
+    "arm_front_extension": [0, 5, 0, -5, 0], "arm_lateral_extension": [80, 5, 0, -5, 0],
+    "driver_step_url": "https://7semi.com/content/datasheets/MD-10116.STEP",
+    "driver_dxf_url": "https://7semi.com/content/datasheets/MD-10116.dxf",
+    "driver_catalog": "https://7semi.com/7semi-vikram-453r6d-45v-3-6a-drv8871-dual-channel-motor-driver-2-channel/?setCurrencyId=1",
+    "wheel_catalog": "https://thinkrobotics.com/products/15kg-load-96mm-omni-mecanum-wheel-with-hex-couplers-l-r-pair",
+    "roller_orientation": "https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc_1_1_mecanum_drive.html",
+    "chip_datasheet": "https://www.ti.com/lit/ds/symlink/drv8871.pdf"
+  }
+}

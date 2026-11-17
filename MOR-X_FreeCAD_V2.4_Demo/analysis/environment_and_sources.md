@@ -1,0 +1,16 @@
+# Environment and source traceability
+
+Audited 17 November 2026 on the Windows workspace, with Ubuntu 24.04 WSL. `/home/hp/axon-engineering/AXON_CODEX_CONTEXT.md` was read from WSL.
+
+| Tool or source | Evidence and usage |
+|---|---|
+| FreeCAD 1.1.4 | `freecad.exe`, `freecadcmd.exe`, bundled Python 3.11, Part/Open CASCADE, Mesh, Import and TechDraw. Used to build BReps, read original CAD, reopen the models, check solids and interference, make STEP/STL, project drawings and export actual GUI views. |
+| WSL OpenMDAO 3.45.2 | Imported from `/home/hp/axon-engineering/generative-design/optimization/.venv/`. SLSQP chassis screen run against saved FreeCAD mass and centre-of-gravity evidence. |
+| WSL Python foundation | Matplotlib 3.11.2 and Pillow imported in the existing isolated environment. Used for PDF/SVG pages and the FreeCAD-derived demo sheet/GIF. FreeCAD’s Windows Pillow DLL was blocked by the machine’s existing application control policy, so page/GIF composition ran in WSL. |
+| Other engineering tools | build123d 0.13.0 imported in its WSL environment. Native Blender 5.2 and OpenSCAD executables were found. CalculiX and ParaView paths were confirmed. The AXON audit records ROS 2, Gazebo, Gmsh, MuJoCo, TopOpt.jl, equation discovery and bench tooling. No solver or hardware qualification is claimed from discovery. |
+| Desktop tools | Computer Use observed the opened FreeCAD master and visible model tree. Remote Desktop Commander listed the connected laptop online. The arm and all generated outputs were handled on the local workspace. |
+| Source arm | Local `MOR-X/[X-ARM]V1 ROBOTIC ARM/cad/L1ARM.V1.FCStd` plus its generator and JSON parameters were inspected. SHA-256 `64f6ba7ed06b5091da9f7335c638d1e900b98f8e4eac4e77001b4f16ee837e50` was confirmed before and after. The long-form local `MOR-X/Robotic Arm { X - ARM }/reports/final_engineering_report.md` was used for the Rev A engineering status, because `reports/STATUS.md` was absent in the short source tree. |
+
+The local skill audit found `ced-design`, `concept-design`, `engineering-optimization`, `robotics-modeling`, `systems-engineering`, `reverse-design`, `experiment-design`, `equation-discovery`, `lab-automation`, `reverse-engineer-anything` and `context7-mcp`. The design used CED for physics and decision framing, robotics modeling for saved-pose and sweep checks, systems engineering for requirements and interface evidence, engineering optimization for the design comparison, and experiment design for staged validation. The scope had no training data, binary investigation, physical instrument runs or new software installation. The existing hardware project used authentic local CAD and supplier evidence.
+
+The supplier references were checked to confirm design inputs. The 7Semi site’s mechanical resource is MD-10116. The downloadable vendor CAD remains separate from the rover source files. [7Semi product and downloads](https://7semi.com/7semi-vikram-453r6d-45v-3-6a-drv8871-dual-channel-motor-driver-2-channel/?setCurrencyId=1) · [ThinkRobotics MOT7013 wheel kit](https://thinkrobotics.com/products/15kg-load-96mm-omni-mecanum-wheel-with-hex-couplers-l-r-pair) · [TI DRV8871 datasheet](https://www.ti.com/lit/ds/symlink/drv8871.pdf) · [WPILib roller orientation](https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc_1_1_mecanum_drive.html)

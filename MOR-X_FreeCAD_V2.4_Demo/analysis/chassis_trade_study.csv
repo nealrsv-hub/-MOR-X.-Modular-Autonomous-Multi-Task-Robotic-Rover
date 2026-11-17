@@ -1,0 +1,6 @@
+case,bridge_mm,estimated_ground_clearance_mm,mass_kg,deflection_mm,stiffness_ratio,stock_cost_delta_INR,front_margin_mm,wheel_torque_Nm,deflection_proxy_pass
+Compact 3 mm bridge,3,29.0,4.241264,0.061141,0.216,-82.795024,99.077622,0.158912,False
+Built demo geometry 5 mm,5,29.0,4.3918,0.013207,1.0,0.0,96.316,0.164552,True
+Reinforced 6 mm bridge,6,29.0,4.467068,0.007643,1.728,41.397512,95.004987,0.167372,True
+Lightened lid and 4 mm bridge,4,29.0,4.299977,0.025794,0.512,-57.952562,97.551442,0.161112,True
+Continuous minimum screen,3.6131,29.0,4.287409,0.035,0.377329,-57.415303,98.210471,0.160641,True
