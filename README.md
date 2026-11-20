@@ -19,6 +19,7 @@ MOR-X is a modular robotics R&D platform for building an autonomous multi-task r
 | Subsystem | Documentation | Status |
 |---|---|---|
 | X-ARM V1 robotic arm | [X-ARM V1](./%5BX-ARM%5DV1%20ROBOTIC%20ARM/README.md) | Design/prototyping; hardware testing pending |
+| Mini Drone | [AERIS-X R04](./Mini%20Drone/README.md) | CAD prototype, physical fit pending |
 | Navigation, autonomy and sensors | To be added as verified files become available | Roadmap/integration |
 
 ## Project discipline
