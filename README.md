@@ -27,3 +27,7 @@ MOR-X is a modular robotics R&D platform for building an autonomous multi-task r
 Design targets, analytical estimates, simulations and physically measured results must be clearly distinguished. Upload only project material that has been reviewed for secrets, personally identifying details, unnecessary device information and third-party licensing restrictions.
 
 > This repository is private. Its contents are still subject to source-control history, collaborator access and later publication; do not commit credentials, private student records or personal data.
+
+## Interactive 3D simulation
+
+[Download standalone HTML](MOR-X-Simulation/MOR-X-Interactive-3D.html) (open locally in your browser) or [download the digital twin and source ZIP](MOR-X-Simulation/MOR-X-Digital-Twin.zip). See [simulation instructions](MOR-X-Simulation/README.md).
